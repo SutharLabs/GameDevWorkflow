@@ -21,4 +21,4 @@ This creates `docs/areas/harbor-market/AREA.md` and folders for references, layo
 
 ## Improve the workflow
 
-Record a repeatable lesson in the guide that owns it. Use a small example that works outside the originating game and link its evidence. Review guide links, Python syntax, and the scaffold dry run before recommending a new pin to a game project. [Agent ownership](docs/AGENT_WORKFLOW.md) · [Build and package verification](docs/BUILD_WORKFLOW.md)
+Use the development update procedure to turn verified game work into a reusable method, route reusable assets to the asset library, and adopt reviewed workflow revisions. [Development updates](docs/DEVELOPMENT_UPDATES.md) · [Open-world starting sequence](docs/workflows/README.md#open-world-starting-sequence)
