@@ -1,0 +1,44 @@
+{
+ "dynamic": 539,
+ "static": 2346,
+ "hits": {
+  "pedestrian x Kits": 1,
+  "cricketer x Kits": 2
+ },
+ "examples": {
+  "pedestrian x Kits": [
+   [
+    "L4_pedestrian_0189",
+    "kit_st_andrews_gate_and_wall_paving",
+    6,
+    [
+     -53.9,
+     -81.5,
+     0.1
+    ]
+   ]
+  ],
+  "cricketer x Kits": [
+   [
+    "L4_cricketer_0190",
+    "kit_vaidya_ground_pitchstrip",
+    8,
+    [
+     288.7,
+     397.3,
+     0.0
+    ]
+   ],
+   [
+    "L4_cricketer_0191",
+    "kit_vaidya_ground_pitchstrip",
+    8,
+    [
+     296.9,
+     381.0,
+     0.0
+    ]
+   ]
+  ]
+ }
+}

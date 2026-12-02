@@ -1,0 +1,833 @@
+{
+ "A_greybox_objects": {
+  "greybox": 1814,
+  "missing_in_L5": [],
+  "max_matrix_delta": 0,
+  "worst": null,
+  "geometry_changed": [],
+  "geometry_changed_n": 0,
+  "material_swaps_by_collection": {
+   "Ground": 27,
+   "Grass": 5,
+   "Streets": 3,
+   "Buildings": 443,
+   "Landmarks": 18,
+   "Kits": 27
+  },
+  "newly_hidden": 1276,
+  "superseded_by": {
+   "L3": 1276
+  },
+  "hidden_without_superseded_by": []
+ },
+ "A_buildings": {
+  "scene_buildings": 450,
+  "greybox_osm_objects": 449,
+  "osm_ways_unique": 449,
+  "visible_in_L5": 449,
+  "scene_ways_without_object": [
+   511064344
+  ]
+ },
+ "B_trees": {
+  "n": 518,
+  "xy_delta_vs_scene_json": {
+   "n": 518,
+   "min": 0.0,
+   "p05": 0.0,
+   "p50": 0.0,
+   "p95": 0.0,
+   "max": 0.0
+  },
+  "xy_delta_vs_greybox_trunk": {
+   "n": 409,
+   "min": 0.0,
+   "p05": 0.0,
+   "p50": 0.0,
+   "p95": 0.0,
+   "max": 0.0
+  },
+  "crown_ratio_L3_halfextent_over_crown_r": {
+   "n": 518,
+   "min": 0.896,
+   "p05": 0.969,
+   "p50": 1.218,
+   "p95": 1.376,
+   "max": 1.41
+  },
+  "crown_ratio_L3_over_greybox_halfextent": {
+   "n": 409,
+   "min": 0.815,
+   "p05": 0.993,
+   "p50": 1.256,
+   "p95": 1.411,
+   "max": 1.446
+  },
+  "top_ratio_L3_over_greybox": {
+   "n": 409,
+   "min": 0.979,
+   "p05": 0.994,
+   "p50": 1.016,
+   "p95": 1.084,
+   "max": 1.123
+  },
+  "top_delta_m": {
+   "n": 409,
+   "min": -0.141,
+   "p05": -0.035,
+   "p50": 0.102,
+   "p95": 0.706,
+   "max": 1.028
+  },
+  "worst_xy": [
+   {
+    "name": "L3_kitflora_00_palm",
+    "src": "kit",
+    "d_scene": 6.117922922112472e-06,
+    "d_greybox_trunk": null,
+    "crown_r": 3.2,
+    "L3_half_extent": 3.9288673400878906,
+    "L3_top": 12.372271537780762,
+    "grey_top": null,
+    "grey_half_extent": null
+   },
+   {
+    "name": "L3_kitflora_01_palm",
+    "src": "kit",
+    "d_scene": 6.1609427365011815e-06,
+    "d_greybox_trunk": null,
+    "crown_r": 3.4,
+    "L3_half_extent": 4.333067178726196,
+    "L3_top": 14.43431568145752,
+    "grey_top": null,
+    "grey_half_extent": null
+   },
+   {
+    "name": "L3_kitflora_02_palm",
+    "src": "kit",
+    "d_scene": 7.338509928960404e-06,
+    "d_greybox_trunk": null,
+    "crown_r": 3.0,
+    "L3_half_extent": 3.9554407596588135,
+    "L3_top": 11.341248512268066,
+    "grey_top": null,
+    "grey_half_extent": null
+   },
+   {
+    "name": "L3_kitflora_03_araucaria",
+    "src": "kit",
+    "d_scene": 9.784679905280539e-06,
+    "d_greybox_trunk": null,
+    "crown_r": 2.6,
+    "L3_half_extent": 3.3654942512512207,
+    "L3_top": 17.399999618530273,
+    "grey_top": null,
+    "grey_half_extent": null
+   },
+   {
+    "name": "L3_kitflora_04_bush",
+    "src": "kit",
+    "d_scene": 9.765699514613301e-06,
+    "d_greybox_trunk": null,
+    "crown_r": 1.6,
+    "L3_half_extent": 2.100425958633423,
+    "L3_top": 2.508936643600464,
+    "grey_top": null,
+    "grey_half_extent": null
+   }
+  ],
+  "worst_top": [
+   {
+    "name": "L3_tree_391_mango",
+    "src": "scene",
+    "d_scene": 1.572839969733389e-06,
+    "d_greybox_trunk": 0.0,
+    "crown_r": 2.1,
+    "L3_half_extent": 2.5970544815063477,
+    "L3_top": 9.098163604736328,
+    "grey_top": 8.1899995803833,
+    "grey_half_extent": 2.048611640930176
+   },
+   {
+    "name": "L3_tree_332_mango",
+    "src": "scene",
+    "d_scene": 4.967901793068725e-06,
+    "d_greybox_trunk": 0.0,
+    "crown_r": 2.2,
+    "L3_half_extent": 2.7914180755615234,
+    "L3_top": 9.642963409423828,
+    "grey_top": 8.65999984741211,
+    "grey_half_extent": 2.1461639404296875
+   },
+   {
+    "name": "L3_tree_421_gulmohar",
+    "src": "scene",
+    "d_scene": 2.2006538567028322e-06,
+    "d_greybox_trunk": 0.0,
+    "crown_r": 2.1,
+    "L3_half_extent": 2.5694141387939453,
+    "L3_top": 9.55768871307373,
+    "grey_top": 8.529999732971191,
+    "grey_half_extent": 2.0486106872558594
+   },
+   {
+    "name": "L3_tree_445_gulmohar",
+    "src": "scene",
+    "d_scene": 1.364787585194269e-05,
+    "d_greybox_trunk": 0.0,
+    "crown_r": 2.0,
+    "L3_half_extent": 2.488494873046875,
+    "L3_top": 9.217315673828125,
+    "grey_top": 8.210000038146973,
+    "grey_half_extent": 1.9510574340820312
+   },
+   {
+    "name": "L3_tree_505_banyan",
+    "src": "scene",
+    "d_scene": 9.650505541231472e-07,
+    "d_greybox_trunk": 0.0,
+    "crown_r": 1.9,
+    "L3_half_extent": 2.3850669860839844,
+    "L3_top": 9.08401107788086,
+    "grey_top": 8.09000015258789,
+    "grey_half_extent": 1.8535041809082031
+   }
+  ]
+ },
+ "C_lamps": {
+  "greybox": 243,
+  "replaced": 243,
+  "missing": [],
+  "max_matrix_delta": 0.0
+ },
+ "D_life": {
+  "roles": {
+   "bus": 1,
+   "rickshaw": 37,
+   "vendor": 6,
+   "parked_car": 130,
+   "scooter": 35,
+   "pedestrian": 200,
+   "cricketer": 18
+  },
+  "vehicles": 203,
+  "people": 224,
+  "missing_tags": [],
+  "centre_inside_building_fp": [],
+  "corner_inside_building_fp": [],
+  "corner_inside_n": 0,
+  "inside_kit_aabb": [
+   [
+    "L4_rickshaw_0005",
+    [
+     "kit_st_peters_frontage_trim"
+    ]
+   ],
+   [
+    "L4_rickshaw_0006",
+    [
+     "kit_st_peters_frontage_iron",
+     "kit_st_peters_frontage_trim"
+    ]
+   ],
+   [
+    "L4_rickshaw_0007",
+    [
+     "kit_st_peters_frontage_iron",
+     "kit_st_peters_frontage_trim"
+    ]
+   ],
+   [
+    "L4_rickshaw_0008",
+    [
+     "kit_st_peters_frontage_iron",
+     "kit_st_peters_frontage_trim"
+    ]
+   ],
+   [
+    "L4_vendor_0009",
+    [
+     "kit_st_peters_frontage_iron",
+     "kit_st_peters_frontage_trim"
+    ]
+   ],
+   [
+    "L4_vendor_0016",
+    [
+     "kit_traffic_signals_signal"
+    ]
+   ],
+   [
+    "L4_rickshaw_0030",
+    [
+     "kit_traffic_signals_signal"
+    ]
+   ],
+   [
+    "L4_rickshaw_0031",
+    [
+     "kit_st_peters_frontage_iron",
+     "kit_st_peters_frontage_trim"
+    ]
+   ],
+   [
+    "L4_parked_car_0169",
+    [
+     "kit_traffic_signals_signal"
+    ]
+   ],
+   [
+    "L4_scooter_0194",
+    [
+     "kit_traffic_signals_signal"
+    ]
+   ],
+   [
+    "L4_scooter_0195",
+    [
+     "kit_traffic_signals_signal"
+    ]
+   ],
+   [
+    "L4_vendor_0010",
+    [
+     "kit_st_peters_frontage_iron",
+     "kit_st_peters_frontage_trim"
+    ]
+   ],
+   [
+    "L4_pedestrian_0011",
+    [
+     "kit_st_peters_frontage_iron",
+     "kit_st_peters_frontage_trim"
+    ]
+   ],
+   [
+    "L4_vendor_0017",
+    [
+     "kit_traffic_signals_signal"
+    ]
+   ],
+   [
+    "L4_pedestrian_0018",
+    [
+     "kit_traffic_signals_signal"
+    ]
+   ],
+   [
+    "L4_pedestrian_0213",
+    [
+     "kit_st_peters_frontage_iron",
+     "kit_st_peters_frontage_trim"
+    ]
+   ],
+   [
+    "L4_pedestrian_0214",
+    [
+     "kit_st_peters_frontage_iron",
+     "kit_st_peters_frontage_trim"
+    ]
+   ],
+   [
+    "L4_pedestrian_0215",
+    [
+     "kit_st_peters_frontage_iron",
+     "kit_st_peters_frontage_trim"
+    ]
+   ],
+   [
+    "L4_pedestrian_0216",
+    [
+     "kit_st_peters_frontage_iron",
+     "kit_st_peters_frontage_trim"
+    ]
+   ],
+   [
+    "L4_pedestrian_0217",
+    [
+     "kit_st_peters_frontage_iron",
+     "kit_st_peters_frontage_trim"
+    ]
+   ]
+  ],
+  "inside_kit_aabb_n": 45,
+  "cars_autos_bus_centre_off_carriageway": [],
+  "scooters_off_carriageway": 0,
+  "pedestrians_on_carriageway": 45,
+  "heading_facing_mismatch": [],
+  "heading_facing_mismatch_n": 0
+ },
+ "E_L4_vs_L3_clipping": {
+  "counts": {
+   "ground_prop": 2
+  },
+  "examples": [
+   [
+    "L4_pedestrian_0239",
+    "L3_bench_3_0"
+   ],
+   [
+    "L4_pedestrian_0377",
+    "L3_bin_04_green"
+   ]
+  ]
+ },
+ "F_L3_props": {
+  "ground_props": 70,
+  "ground_in_building": [],
+  "ground_on_carriageway": [],
+  "ground_in_kit_aabb": [
+   {
+    "name": "L3_signal_1_1",
+    "in_building": null,
+    "depth": null,
+    "on_carriageway": false,
+    "in_kit": [
+     "kit_traffic_signals_signal"
+    ]
+   },
+   {
+    "name": "L3_feeder_15",
+    "in_building": null,
+    "depth": null,
+    "on_carriageway": false,
+    "in_kit": [
+     "kit_traffic_signals_signal"
+    ]
+   },
+   {
+    "name": "L3_bench_3_1",
+    "in_building": null,
+    "depth": null,
+    "on_carriageway": false,
+    "in_kit": [
+     "kit_st_andrews_church_roof"
+    ]
+   },
+   {
+    "name": "L3_bench_18_3",
+    "in_building": null,
+    "depth": null,
+    "on_carriageway": false,
+    "in_kit": [
+     "kit_vaidya_ground_iron"
+    ]
+   },
+   {
+    "name": "L3_bench_20_1",
+    "in_building": null,
+    "depth": null,
+    "on_carriageway": false,
+    "in_kit": [
+     "kit_vaidya_ground_iron"
+    ]
+   },
+   {
+    "name": "L3_bench_20_3",
+    "in_building": null,
+    "depth": null,
+    "on_carriageway": false,
+    "in_kit": [
+     "kit_vaidya_ground_iron"
+    ]
+   },
+   {
+    "name": "L3_bollard_20_0",
+    "in_building": null,
+    "depth": null,
+    "on_carriageway": false,
+    "in_kit": [
+     "kit_vaidya_ground_iron"
+    ]
+   },
+   {
+    "name": "L3_bollard_20_1",
+    "in_building": null,
+    "depth": null,
+    "on_carriageway": false,
+    "in_kit": [
+     "kit_vaidya_ground_iron"
+    ]
+   },
+   {
+    "name": "L3_bollard_20_2",
+    "in_building": null,
+    "depth": null,
+    "on_carriageway": false,
+    "in_kit": [
+     "kit_vaidya_ground_iron"
+    ]
+   },
+   {
+    "name": "L3_bollard_20_3",
+    "in_building": null,
+    "depth": null,
+    "on_carriageway": false,
+    "in_kit": [
+     "kit_vaidya_ground_iron"
+    ]
+   }
+  ],
+  "roof_props": 306,
+  "roof_props_not_over_footprint": []
+ },
+ "G_L1": {
+  "L1_road_markings": {
+   "z_min": 0.05,
+   "z_max": 0.05
+  },
+  "L1_asphalt_patches": {
+   "z_min": 0.045,
+   "z_max": 0.046
+  },
+  "L1_manhole_covers": {
+   "z_min": 0.047,
+   "z_max": 0.047
+  },
+  "street:carriageway": {
+   "z_min": 0.04,
+   "z_max": 0.04
+  },
+  "street:footways": {
+   "z_min": 0.05,
+   "z_max": 0.05
+  },
+  "street:sidewalks": {
+   "z_min": 0.0,
+   "z_max": 0.15
+  }
+ },
+ "H_images": [
+  {
+   "name": "asphalt.jpg",
+   "filepath": "/root\\motion\\projects\\_scratch\\amg-layers-xeon32-s5\\greybox-map\\layers\\tex\\asphalt.jpg",
+   "packed": false,
+   "size": [
+    0,
+    0
+   ],
+   "users": 2
+  },
+  {
+   "name": "asphalt_normal.png",
+   "filepath": "/root\\motion\\projects\\_scratch\\amg-layers-xeon32-s5\\greybox-map\\layers\\tex\\asphalt_normal.png",
+   "packed": false,
+   "size": [
+    0,
+    0
+   ],
+   "users": 2
+  },
+  {
+   "name": "clay_tile.jpg",
+   "filepath": "/root\\motion\\projects\\_scratch\\amg-layers-xeon32-s5\\greybox-map\\layers\\tex\\clay_tile.jpg",
+   "packed": false,
+   "size": [
+    0,
+    0
+   ],
+   "users": 3
+  },
+  {
+   "name": "concrete.jpg",
+   "filepath": "/root\\motion\\projects\\_scratch\\amg-layers-xeon32-s5\\greybox-map\\layers\\tex\\concrete.jpg",
+   "packed": false,
+   "size": [
+    0,
+    0
+   ],
+   "users": 2
+  },
+  {
+   "name": "concrete_normal.png",
+   "filepath": "/root\\motion\\projects\\_scratch\\amg-layers-xeon32-s5\\greybox-map\\layers\\tex\\concrete_normal.png",
+   "packed": false,
+   "size": [
+    0,
+    0
+   ],
+   "users": 1
+  },
+  {
+   "name": "gen_L1_dirt.png",
+   "filepath": "/root\\motion\\projects\\_scratch\\amg-layers-xeon32-s5\\greybox-map\\layers\\tex\\gen_L1_dirt.png",
+   "packed": false,
+   "size": [
+    0,
+    0
+   ],
+   "users": 1
+  },
+  {
+   "name": "gen_L1_kerb.png",
+   "filepath": "/root\\motion\\projects\\_scratch\\amg-layers-xeon32-s5\\greybox-map\\layers\\tex\\gen_L1_kerb.png",
+   "packed": false,
+   "size": [
+    0,
+    0
+   ],
+   "users": 1
+  },
+  {
+   "name": "gen_L1_lawn.png",
+   "filepath": "/root\\motion\\projects\\_scratch\\amg-layers-xeon32-s5\\greybox-map\\layers\\tex\\gen_L1_lawn.png",
+   "packed": false,
+   "size": [
+    0,
+    0
+   ],
+   "users": 1
+  },
+  {
+   "name": "gen_L1_maidan.png",
+   "filepath": "/root\\motion\\projects\\_scratch\\amg-layers-xeon32-s5\\greybox-map\\layers\\tex\\gen_L1_maidan.png",
+   "packed": false,
+   "size": [
+    0,
+    0
+   ],
+   "users": 1
+  },
+  {
+   "name": "gen_L1_manhole.png",
+   "filepath": "/root\\motion\\projects\\_scratch\\amg-layers-xeon32-s5\\greybox-map\\layers\\tex\\gen_L1_manhole.png",
+   "packed": false,
+   "size": [
+    0,
+    0
+   ],
+   "users": 1
+  },
+  {
+   "name": "gen_L1_pitch.png",
+   "filepath": "/root\\motion\\projects\\_scratch\\amg-layers-xeon32-s5\\greybox-map\\layers\\tex\\gen_L1_pitch.png",
+   "packed": false,
+   "size": [
+    0,
+    0
+   ],
+   "users": 1
+  },
+  {
+   "name": "gen_L1_rough.png",
+   "filepath": "/root\\motion\\projects\\_scratch\\amg-layers-xeon32-s5\\greybox-map\\layers\\tex\\gen_L1_rough.png",
+   "packed": false,
+   "size": [
+    0,
+    0
+   ],
+   "users": 1
+  },
+  {
+   "name": "gen_L1_turf.png",
+   "filepath": "/root\\motion\\projects\\_scratch\\amg-layers-xeon32-s5\\greybox-map\\layers\\tex\\gen_L1_turf.png",
+   "packed": false,
+   "size": [
+    0,
+    0
+   ],
+   "users": 1
+  },
+  {
+   "name": "gen_L2_fascia.png",
+   "filepath": "/root\\motion\\projects\\_scratch\\amg-layers-xeon32-s5\\greybox-map\\layers\\tex\\gen_L2_fascia.png",
+   "packed": false,
+   "size": [
+    0,
+    0
+   ],
+   "users": 1
+  },
+  {
+   "name": "gen_L2_plaster_soft.png",
+   "filepath": "/root\\motion\\projects\\_scratch\\amg-layers-xeon32-s5\\greybox-map\\layers\\tex\\gen_L2_plaster_soft.png",
+   "packed": false,
+   "size": [
+    0,
+    0
+   ],
+   "users": 9
+  },
+  {
+   "name": "gen_L2_roof_concrete.png",
+   "filepath": "/root\\motion\\projects\\_scratch\\amg-layers-xeon32-s5\\greybox-map\\layers\\tex\\gen_L2_roof_concrete.png",
+   "packed": false,
+   "size": [
+    0,
+    0
+   ],
+   "users": 1
+  },
+  {
+   "name": "gen_L2_shutter.png",
+   "filepath": "/root\\motion\\projects\\_scratch\\amg-layers-xeon32-s5\\greybox-map\\layers\\tex\\gen_L2_shutter.png",
+   "packed": false,
+   "size": [
+    0,
+    0
+   ],
+   "users": 2
+  },
+  {
+   "name": "gen_L3_bark.png",
+   "filepath": "/root\\motion\\projects\\_scratch\\amg-layers-xeon32-s5\\greybox-map\\layers\\tex\\gen_L3_bark.png",
+   "packed": false,
+   "size": [
+    0,
+    0
+   ],
+   "users": 2
+  },
+  {
+   "name": "gen_L3_bougainvillea.png",
+   "filepath": "/root\\motion\\projects\\_scratch\\amg-layers-xeon32-s5\\greybox-map\\layers\\tex\\gen_L3_bougainvillea.png",
+   "packed": false,
+   "size": [
+    0,
+    0
+   ],
+   "users": 1
+  },
+  {
+   "name": "gen_L3_frond.png",
+   "filepath": "/root\\motion\\projects\\_scratch\\amg-layers-xeon32-s5\\greybox-map\\layers\\tex\\gen_L3_frond.png",
+   "packed": false,
+   "size": [
+    0,
+    0
+   ],
+   "users": 1
+  },
+  {
+   "name": "gen_L3_leaf_dark.png",
+   "filepath": "/root\\motion\\projects\\_scratch\\amg-layers-xeon32-s5\\greybox-map\\layers\\tex\\gen_L3_leaf_dark.png",
+   "packed": false,
+   "size": [
+    0,
+    0
+   ],
+   "users": 1
+  },
+  {
+   "name": "gen_L3_leaf_gulmohar.png",
+   "filepath": "/root\\motion\\projects\\_scratch\\amg-layers-xeon32-s5\\greybox-map\\layers\\tex\\gen_L3_leaf_gulmohar.png",
+   "packed": false,
+   "size": [
+    0,
+    0
+   ],
+   "users": 1
+  },
+  {
+   "name": "gen_L3_leaf_light.png",
+   "filepath": "/root\\motion\\projects\\_scratch\\amg-layers-xeon32-s5\\greybox-map\\layers\\tex\\gen_L3_leaf_light.png",
+   "packed": false,
+   "size": [
+    0,
+    0
+   ],
+   "users": 1
+  },
+  {
+   "name": "gen_L4_palette.png",
+   "filepath": "/root\\motion\\projects\\_scratch\\amg-layers-xeon32-s5\\greybox-map\\layers\\tex\\gen_L4_palette.png",
+   "packed": false,
+   "size": [
+    0,
+    0
+   ],
+   "users": 2
+  },
+  {
+   "name": "gravel.jpg",
+   "filepath": "/root\\motion\\projects\\_scratch\\amg-layers-xeon32-s5\\greybox-map\\layers\\tex\\gravel.jpg",
+   "packed": false,
+   "size": [
+    0,
+    0
+   ],
+   "users": 1
+  },
+  {
+   "name": "hill_road_pavers.jpg",
+   "filepath": "/root\\motion\\projects\\_scratch\\amg-layers-xeon32-s5\\greybox-map\\layers\\tex\\hill_road_pavers.jpg",
+   "packed": false,
+   "size": [
+    0,
+    0
+   ],
+   "users": 1
+  },
+  {
+   "name": "hill_road_pavers_normal.png",
+   "filepath": "/root\\motion\\projects\\_scratch\\amg-layers-xeon32-s5\\greybox-map\\layers\\tex\\hill_road_pavers_normal.png",
+   "packed": false,
+   "size": [
+    0,
+    0
+   ],
+   "users": 1
+  },
+  {
+   "name": "plaster_normal.png",
+   "filepath": "/root\\motion\\projects\\_scratch\\amg-layers-xeon32-s5\\greybox-map\\layers\\tex\\plaster_normal.png",
+   "packed": false,
+   "size": [
+    0,
+    0
+   ],
+   "users": 9
+  },
+  {
+   "name": "rainwear_asphalt.jpg",
+   "filepath": "/root\\motion\\projects\\_scratch\\amg-layers-xeon32-s5\\greybox-map\\layers\\tex\\rainwear_asphalt.jpg",
+   "packed": false,
+   "size": [
+    0,
+    0
+   ],
+   "users": 1
+  },
+  {
+   "name": "rainwear_asphalt_normal.png",
+   "filepath": "/root\\motion\\projects\\_scratch\\amg-layers-xeon32-s5\\greybox-map\\layers\\tex\\rainwear_asphalt_normal.png",
+   "packed": false,
+   "size": [
+    0,
+    0
+   ],
+   "users": 1
+  },
+  {
+   "name": "timber.jpg",
+   "filepath": "/root\\motion\\projects\\_scratch\\amg-layers-xeon32-s5\\greybox-map\\layers\\tex\\timber.jpg",
+   "packed": false,
+   "size": [
+    0,
+    0
+   ],
+   "users": 1
+  },
+  {
+   "name": "weathered_paint.jpg",
+   "filepath": "/root\\motion\\projects\\_scratch\\amg-layers-xeon32-s5\\greybox-map\\layers\\tex\\weathered_paint.jpg",
+   "packed": false,
+   "size": [
+    0,
+    0
+   ],
+   "users": 12
+  },
+  {
+   "name": "weathered_paint_normal.png",
+   "filepath": "/root\\motion\\projects\\_scratch\\amg-layers-xeon32-s5\\greybox-map\\layers\\tex\\weathered_paint_normal.png",
+   "packed": false,
+   "size": [
+    0,
+    0
+   ],
+   "users": 12
+  }
+ ],
+ "H_reference_used": []
+}

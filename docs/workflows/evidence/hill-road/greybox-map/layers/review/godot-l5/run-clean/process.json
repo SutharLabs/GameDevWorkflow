@@ -1,0 +1,16 @@
+{
+  "gpu": [
+    {
+      "Name": "Intel(R) Iris(R) Xe Graphics",
+      "DriverVersion": "32.0.101.7085"
+    }
+  ],
+  "asset_sha256": "33B95A77C3224C7AF82A9AEA138EBBC44461002E66A15ECEA8A04B6A2B2DD2A2",
+  "district_daylight_sha256": "B51863F43CBCA9EF0B977B22EA26CF1986954BF0F7DE1C45086A003872680859",
+  "sample_count": 193,
+  "peak_working_set_bytes": 740483072.0,
+  "peak_private_bytes": 767602688.0,
+  "runtime_seconds": 47.1168177,
+  "timed_out": false,
+  "exit_code": 0
+}

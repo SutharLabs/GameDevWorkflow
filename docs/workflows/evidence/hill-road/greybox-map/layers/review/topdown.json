@@ -1,0 +1,41 @@
+{
+ "render_px": [
+  1404,
+  940
+ ],
+ "m_per_px": 0.6253,
+ "global_phase_shift_px": [
+  0,
+  0
+ ],
+ "global_peak": 0.196,
+ "tiles": 70,
+ "tiles_confident": 52,
+ "tile_shift_px": {
+  "max": 2.0,
+  "nonzero": 1
+ },
+ "footprint_outline_best_offset_px": {
+  "L0": [
+   0,
+   -1
+  ],
+  "L5": [
+   0,
+   -1
+  ]
+ },
+ "outline_edge_score_at_0": {
+  "L0": 61.73,
+  "L5": 32.39
+ },
+ "nonzero_tiles": [
+  [
+   768,
+   0,
+   -2,
+   0,
+   0.16749440133571625
+  ]
+ ]
+}

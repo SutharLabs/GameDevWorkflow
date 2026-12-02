@@ -1,0 +1,976 @@
+{
+ "files": {
+  "common.py": {
+   "sha256_12": "6aa8f4180b91",
+   "bytes": 8881
+  },
+  "build_layers.py": {
+   "sha256_12": "2bcc5ee9d023",
+   "bytes": 6896
+  },
+  "L1_ground.py": {
+   "sha256_12": "067fec157a63",
+   "bytes": 24270
+  },
+  "L2_facades.py": {
+   "sha256_12": "aa9a4d728908",
+   "bytes": 26575
+  },
+  "L3_props.py": {
+   "sha256_12": "8c82e780f5d0",
+   "bytes": 44747
+  },
+  "L4_life.py": {
+   "sha256_12": "ade139ec3ff4",
+   "bytes": 42389
+  },
+  "L5_light.py": {
+   "sha256_12": "0e3649f24082",
+   "bytes": 20001
+  },
+  "remote_layer.ps1": {
+   "sha256_12": "7c688b5e00b0",
+   "bytes": 2690
+  },
+  "ue_import_check.py": {
+   "sha256_12": "57e511b84a33",
+   "bytes": 4504
+  },
+  "map/ranwar-greybox.blend": {
+   "sha256_12": "062489a8e567",
+   "bytes": 1299905
+  },
+  "map/scene.json": {
+   "sha256_12": "6d70b0cfb69c",
+   "bytes": 655779
+  },
+  "map/kits.json": {
+   "sha256_12": "01028c3b0a17",
+   "bytes": 117706
+  },
+  "map/grass.json": {
+   "sha256_12": "3cbc3c9ba6ce",
+   "bytes": 1605921
+  },
+  "map/cameras.json": {
+   "sha256_12": "ae0ab2b8f289",
+   "bytes": 763
+  },
+  "out/ranwar-L0.blend": {
+   "sha256_12": "a20e1fa46699",
+   "bytes": 1300568
+  },
+  "out/ranwar-L5.blend": {
+   "sha256_12": "8fcda12ba49d",
+   "bytes": 33503582
+  },
+  "out/ranwar-L5_night.blend": {
+   "sha256_12": "252c5b1fbb4d",
+   "bytes": 33504018
+  },
+  "out/ranwar-L5.glb": {
+   "sha256_12": "24c9af168c00",
+   "bytes": 95767556
+  },
+  "out/ranwar-L0.glb": {
+   "sha256_12": "8ec392bf10db",
+   "bytes": 3032096
+  }
+ },
+ "stats": {
+  "L0": {
+   "tag": null,
+   "applied": null,
+   "host": "cisco-virtual-machine",
+   "total_s": 56.7,
+   "glb_mb": 2.9,
+   "render_s_sum": 55.4,
+   "n_renders": 13,
+   "final": {
+    "objects": 1800,
+    "triangles": 126095,
+    "materials": 44,
+    "draw_call_proxy": 2249,
+    "images": 0,
+    "texture_mem_mb_rgba8_mips": 0.0
+   },
+   "layers": []
+  },
+  "L1": {
+   "tag": "L1",
+   "applied": [
+    1
+   ],
+   "host": "cisco-virtual-machine",
+   "total_s": 61.6,
+   "glb_mb": null,
+   "render_s_sum": 60.4,
+   "n_renders": 13,
+   "final": {
+    "objects": 1803,
+    "triangles": 130953,
+    "materials": 44,
+    "draw_call_proxy": 2254,
+    "images": 17,
+    "texture_mem_mb_rgba8_mips": 45.6
+   },
+   "layers": [
+    {
+     "layer": 1,
+     "seconds": 0.7,
+     "delta": {
+      "objects": 3,
+      "triangles": 4858,
+      "materials": 0,
+      "draw_call_proxy": 5,
+      "images": 17
+     }
+    }
+   ]
+  },
+  "L2": {
+   "tag": "L2",
+   "applied": [
+    1,
+    2
+   ],
+   "host": "cisco-virtual-machine",
+   "total_s": 75.3,
+   "glb_mb": null,
+   "render_s_sum": 70.3,
+   "n_renders": 13,
+   "final": {
+    "objects": 1812,
+    "triangles": 1143883,
+    "materials": 55,
+    "draw_call_proxy": 2263,
+    "images": 26,
+    "texture_mem_mb_rgba8_mips": 60.5
+   },
+   "layers": [
+    {
+     "layer": 1,
+     "seconds": 0.7,
+     "delta": {
+      "objects": 3,
+      "triangles": 4858,
+      "materials": 0,
+      "draw_call_proxy": 5,
+      "images": 17
+     }
+    },
+    {
+     "layer": 2,
+     "seconds": 3.7,
+     "delta": {
+      "objects": 9,
+      "triangles": 1012930,
+      "materials": 11,
+      "draw_call_proxy": 9,
+      "images": 9
+     }
+    }
+   ]
+  },
+  "L3": {
+   "tag": "L3",
+   "applied": [
+    1,
+    2,
+    3
+   ],
+   "host": "cisco-virtual-machine",
+   "total_s": 170.4,
+   "glb_mb": null,
+   "render_s_sum": 159.2,
+   "n_renders": 13,
+   "final": {
+    "objects": 1673,
+    "triangles": 1761720,
+    "materials": 69,
+    "draw_call_proxy": 3228,
+    "images": 32,
+    "texture_mem_mb_rgba8_mips": 68.5
+   },
+   "layers": [
+    {
+     "layer": 1,
+     "seconds": 1.3,
+     "delta": {
+      "objects": 3,
+      "triangles": 4858,
+      "materials": 0,
+      "draw_call_proxy": 5,
+      "images": 17
+     }
+    },
+    {
+     "layer": 2,
+     "seconds": 7.1,
+     "delta": {
+      "objects": 9,
+      "triangles": 1012930,
+      "materials": 11,
+      "draw_call_proxy": 9,
+      "images": 9
+     }
+    },
+    {
+     "layer": 3,
+     "seconds": 1.5,
+     "delta": {
+      "objects": -139,
+      "triangles": 617837,
+      "materials": 14,
+      "draw_call_proxy": 965,
+      "images": 6
+     }
+    }
+   ]
+  },
+  "L4": {
+   "tag": "L4",
+   "applied": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "host": "cisco-virtual-machine",
+   "total_s": 94.3,
+   "glb_mb": null,
+   "render_s_sum": 87.5,
+   "n_renders": 13,
+   "final": {
+    "objects": 2100,
+    "triangles": 1862076,
+    "materials": 71,
+    "draw_call_proxy": 3655,
+    "images": 33,
+    "texture_mem_mb_rgba8_mips": 68.6
+   },
+   "layers": [
+    {
+     "layer": 1,
+     "seconds": 0.7,
+     "delta": {
+      "objects": 3,
+      "triangles": 4858,
+      "materials": 0,
+      "draw_call_proxy": 5,
+      "images": 17
+     }
+    },
+    {
+     "layer": 2,
+     "seconds": 3.7,
+     "delta": {
+      "objects": 9,
+      "triangles": 1012930,
+      "materials": 11,
+      "draw_call_proxy": 9,
+      "images": 9
+     }
+    },
+    {
+     "layer": 3,
+     "seconds": 0.7,
+     "delta": {
+      "objects": -139,
+      "triangles": 617837,
+      "materials": 14,
+      "draw_call_proxy": 965,
+      "images": 6
+     }
+    },
+    {
+     "layer": 4,
+     "seconds": 1.0,
+     "delta": {
+      "objects": 427,
+      "triangles": 100356,
+      "materials": 2,
+      "draw_call_proxy": 427,
+      "images": 1
+     }
+    }
+   ]
+  },
+  "L5": {
+   "tag": "L5",
+   "applied": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "host": "cisco-virtual-machine",
+   "total_s": 224.1,
+   "glb_mb": 91.3,
+   "render_s_sum": 203.4,
+   "n_renders": 13,
+   "final": {
+    "objects": 2100,
+    "triangles": 1862076,
+    "materials": 71,
+    "draw_call_proxy": 3655,
+    "images": 33,
+    "texture_mem_mb_rgba8_mips": 68.6
+   },
+   "layers": [
+    {
+     "layer": 1,
+     "seconds": 1.3,
+     "delta": {
+      "objects": 3,
+      "triangles": 4858,
+      "materials": 0,
+      "draw_call_proxy": 5,
+      "images": 17
+     }
+    },
+    {
+     "layer": 2,
+     "seconds": 7.0,
+     "delta": {
+      "objects": 9,
+      "triangles": 1012930,
+      "materials": 11,
+      "draw_call_proxy": 9,
+      "images": 9
+     }
+    },
+    {
+     "layer": 3,
+     "seconds": 1.5,
+     "delta": {
+      "objects": -139,
+      "triangles": 617837,
+      "materials": 14,
+      "draw_call_proxy": 965,
+      "images": 6
+     }
+    },
+    {
+     "layer": 4,
+     "seconds": 2.0,
+     "delta": {
+      "objects": 427,
+      "triangles": 100356,
+      "materials": 2,
+      "draw_call_proxy": 427,
+      "images": 1
+     }
+    },
+    {
+     "layer": 5,
+     "seconds": 1.6,
+     "delta": {
+      "objects": 0,
+      "triangles": 0,
+      "materials": 0,
+      "draw_call_proxy": 0,
+      "images": 0
+     }
+    }
+   ]
+  },
+  "L5_night": {
+   "tag": "L5_night",
+   "applied": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "host": "cisco-virtual-machine",
+   "total_s": 176.9,
+   "glb_mb": null,
+   "render_s_sum": 161.6,
+   "n_renders": 13,
+   "final": {
+    "objects": 2100,
+    "triangles": 1862076,
+    "materials": 71,
+    "draw_call_proxy": 3655,
+    "images": 33,
+    "texture_mem_mb_rgba8_mips": 68.6
+   },
+   "layers": [
+    {
+     "layer": 1,
+     "seconds": 1.3,
+     "delta": {
+      "objects": 3,
+      "triangles": 4858,
+      "materials": 0,
+      "draw_call_proxy": 5,
+      "images": 17
+     }
+    },
+    {
+     "layer": 2,
+     "seconds": 7.0,
+     "delta": {
+      "objects": 9,
+      "triangles": 1012930,
+      "materials": 11,
+      "draw_call_proxy": 9,
+      "images": 9
+     }
+    },
+    {
+     "layer": 3,
+     "seconds": 1.6,
+     "delta": {
+      "objects": -139,
+      "triangles": 617837,
+      "materials": 14,
+      "draw_call_proxy": 965,
+      "images": 6
+     }
+    },
+    {
+     "layer": 4,
+     "seconds": 2.1,
+     "delta": {
+      "objects": 427,
+      "triangles": 100356,
+      "materials": 2,
+      "draw_call_proxy": 427,
+      "images": 1
+     }
+    },
+    {
+     "layer": 5,
+     "seconds": 1.7,
+     "delta": {
+      "objects": 0,
+      "triangles": 0,
+      "materials": 0,
+      "draw_call_proxy": 0,
+      "images": 0
+     }
+    }
+   ]
+  },
+  "test_L1": {
+   "tag": "test_L1",
+   "applied": [
+    1
+   ],
+   "host": "cisco-virtual-machine",
+   "total_s": 35.2,
+   "glb_mb": null,
+   "render_s_sum": 34.1,
+   "n_renders": 7,
+   "final": {
+    "objects": 1803,
+    "triangles": 130953,
+    "materials": 44,
+    "draw_call_proxy": 2254,
+    "images": 17,
+    "texture_mem_mb_rgba8_mips": 45.6
+   },
+   "layers": [
+    {
+     "layer": 1,
+     "seconds": 0.6,
+     "delta": {
+      "objects": 3,
+      "triangles": 4858,
+      "materials": 0,
+      "draw_call_proxy": 5,
+      "images": 17
+     }
+    }
+   ]
+  },
+  "test_L2": {
+   "tag": "test_L2",
+   "applied": [
+    2
+   ],
+   "host": "cisco-virtual-machine",
+   "total_s": 84.9,
+   "glb_mb": null,
+   "render_s_sum": 76.8,
+   "n_renders": 8,
+   "final": {
+    "objects": 1809,
+    "triangles": 1139025,
+    "materials": 55,
+    "draw_call_proxy": 2258,
+    "images": 9,
+    "texture_mem_mb_rgba8_mips": 15.0
+   },
+   "layers": [
+    {
+     "layer": 2,
+     "seconds": 7.2,
+     "delta": {
+      "objects": 9,
+      "triangles": 1012930,
+      "materials": 11,
+      "draw_call_proxy": 9,
+      "images": 9
+     }
+    }
+   ]
+  },
+  "test_L3": {
+   "tag": "test_L3",
+   "applied": [
+    3
+   ],
+   "host": "cisco-virtual-machine",
+   "total_s": 31.6,
+   "glb_mb": null,
+   "render_s_sum": 30.3,
+   "n_renders": 6,
+   "final": {
+    "objects": 1661,
+    "triangles": 743932,
+    "materials": 58,
+    "draw_call_proxy": 3214,
+    "images": 7,
+    "texture_mem_mb_rgba8_mips": 9.3
+   },
+   "layers": [
+    {
+     "layer": 3,
+     "seconds": 0.8,
+     "delta": {
+      "objects": -139,
+      "triangles": 617837,
+      "materials": 14,
+      "draw_call_proxy": 965,
+      "images": 7
+     }
+    }
+   ]
+  },
+  "test_L4": {
+   "tag": "test_L4",
+   "applied": [
+    4
+   ],
+   "host": "SSLAP-CG-CISCO",
+   "total_s": 7.9,
+   "glb_mb": 3.6,
+   "render_s_sum": 0,
+   "n_renders": 0,
+   "final": {
+    "objects": 2227,
+    "triangles": 226451,
+    "materials": 46,
+    "draw_call_proxy": 2676,
+    "images": 1,
+    "texture_mem_mb_rgba8_mips": 0.1
+   },
+   "layers": [
+    {
+     "layer": 4,
+     "seconds": 3.5,
+     "delta": {
+      "objects": 427,
+      "triangles": 100356,
+      "materials": 2,
+      "draw_call_proxy": 427,
+      "images": 1
+     }
+    }
+   ]
+  },
+  "test_L5": {
+   "tag": "test_L5",
+   "applied": [
+    5
+   ],
+   "host": "SSLAP-CG-CISCO",
+   "total_s": 3.4,
+   "glb_mb": null,
+   "render_s_sum": 0,
+   "n_renders": 0,
+   "final": {
+    "objects": 1800,
+    "triangles": 126095,
+    "materials": 44,
+    "draw_call_proxy": 2249,
+    "images": 0,
+    "texture_mem_mb_rgba8_mips": 0.0
+   },
+   "layers": [
+    {
+     "layer": 5,
+     "seconds": 1.4,
+     "delta": {
+      "objects": 0,
+      "triangles": 0,
+      "materials": 0,
+      "draw_call_proxy": 0,
+      "images": 0
+     }
+    }
+   ]
+  },
+  "test_L5_night": {
+   "tag": "test_L5_night",
+   "applied": [
+    5
+   ],
+   "host": "SSLAP-CG-CISCO",
+   "total_s": 2.5,
+   "glb_mb": null,
+   "render_s_sum": 0,
+   "n_renders": 0,
+   "final": {
+    "objects": 1800,
+    "triangles": 126095,
+    "materials": 44,
+    "draw_call_proxy": 2249,
+    "images": 0,
+    "texture_mem_mb_rgba8_mips": 0.0
+   },
+   "layers": [
+    {
+     "layer": 5,
+     "seconds": 1.0,
+     "delta": {
+      "objects": 0,
+      "triangles": 0,
+      "materials": 0,
+      "draw_call_proxy": 0,
+      "images": 0
+     }
+    }
+   ]
+  }
+ },
+ "logs": {
+  "amg-layers-epyc24": {
+   "start": "2026-11-27T23:39:50+05:30",
+   "node": "epyc24",
+   "cpus": "24",
+   "blender": "5.3.0 02f0899d78e3",
+   "done": [
+    [
+     "L0",
+     "57"
+    ]
+   ],
+   "layers": 0,
+   "tracebacks": 0,
+   "errors": 0,
+   "warnings_nonCUEW": []
+  },
+  "amg-layers-epyc24-l1": {
+   "start": "2026-11-27T23:59:35+05:30",
+   "node": "epyc24",
+   "cpus": "24",
+   "blender": "5.3.0 02f0899d78e3",
+   "done": [
+    [
+     "test_L1",
+     "35"
+    ]
+   ],
+   "layers": 1,
+   "tracebacks": 0,
+   "errors": 0,
+   "warnings_nonCUEW": []
+  },
+  "amg-layers-epyc24-l3": {
+   "start": "2026-11-28T00:01:35+05:30",
+   "node": "epyc24",
+   "cpus": "24",
+   "blender": "5.3.0 02f0899d78e3",
+   "done": [
+    [
+     "test_L3",
+     "32"
+    ]
+   ],
+   "layers": 1,
+   "tracebacks": 0,
+   "errors": 0,
+   "warnings_nonCUEW": []
+  },
+  "amg-layers-epyc24-l5": {
+   "start": "2026-11-28T00:08:22+05:30",
+   "node": "epyc24",
+   "cpus": "24",
+   "blender": "5.3.0 02f0899d78e3",
+   "done": [
+    [
+     "test_L5_night",
+     "29"
+    ]
+   ],
+   "layers": 1,
+   "tracebacks": 0,
+   "errors": 0,
+   "warnings_nonCUEW": []
+  },
+  "amg-layers-epyc24-s1": {
+   "start": "2026-11-28T00:12:42+05:30",
+   "node": "epyc24",
+   "cpus": "24",
+   "blender": "5.3.0 02f0899d78e3",
+   "done": [
+    [
+     "L1",
+     "62"
+    ]
+   ],
+   "layers": 1,
+   "tracebacks": 0,
+   "errors": 0,
+   "warnings_nonCUEW": []
+  },
+  "amg-layers-epyc24-s2": {
+   "start": "2026-11-28T00:13:44+05:30",
+   "node": "epyc24",
+   "cpus": "24",
+   "blender": "5.3.0 02f0899d78e3",
+   "done": [
+    [
+     "L2",
+     "75"
+    ]
+   ],
+   "layers": 2,
+   "tracebacks": 0,
+   "errors": 0,
+   "warnings_nonCUEW": []
+  },
+  "amg-layers-epyc24-s4": {
+   "start": "2026-11-28T00:15:00+05:30",
+   "node": "epyc24",
+   "cpus": "24",
+   "blender": "5.3.0 02f0899d78e3",
+   "done": [
+    [
+     "L4",
+     "94"
+    ]
+   ],
+   "layers": 4,
+   "tracebacks": 0,
+   "errors": 0,
+   "warnings_nonCUEW": []
+  },
+  "amg-layers-xeon32-l2": {
+   "start": "2026-11-28T00:11:54+05:30",
+   "node": "xeon32",
+   "cpus": "32",
+   "blender": "5.3.0 02f0899d78e3",
+   "done": [
+    [
+     "test_L2",
+     "85"
+    ]
+   ],
+   "layers": 1,
+   "tracebacks": 0,
+   "errors": 0,
+   "warnings_nonCUEW": []
+  },
+  "amg-layers-xeon32-l4": {
+   "start": "2026-11-28T00:09:55+05:30",
+   "node": "xeon32",
+   "cpus": "32",
+   "blender": "5.3.0 02f0899d78e3",
+   "done": [
+    [
+     "test_L4",
+     "48"
+    ]
+   ],
+   "layers": 1,
+   "tracebacks": 0,
+   "errors": 0,
+   "warnings_nonCUEW": []
+  },
+  "amg-layers-xeon32-s3": {
+   "start": "2026-11-28T00:27:15+05:30",
+   "node": "xeon32",
+   "cpus": "32",
+   "blender": "5.3.0 02f0899d78e3",
+   "done": [
+    [
+     "L3",
+     "170"
+    ]
+   ],
+   "layers": 3,
+   "tracebacks": 0,
+   "errors": 0,
+   "warnings_nonCUEW": []
+  },
+  "amg-layers-xeon32-s5": {
+   "start": "2026-11-28T00:30:06+05:30",
+   "node": "xeon32",
+   "cpus": "32",
+   "blender": "5.3.0 02f0899d78e3",
+   "done": [
+    [
+     "L5",
+     "224"
+    ]
+   ],
+   "layers": 5,
+   "tracebacks": 0,
+   "errors": 0,
+   "warnings_nonCUEW": []
+  },
+  "amg-layers-xeon32-s5n": {
+   "start": "2026-11-28T00:24:16+05:30",
+   "node": "xeon32",
+   "cpus": "32",
+   "blender": "5.3.0 02f0899d78e3",
+   "done": [
+    [
+     "L5_night",
+     "177"
+    ]
+   ],
+   "layers": 5,
+   "tracebacks": 0,
+   "errors": 0,
+   "warnings_nonCUEW": []
+  }
+ },
+ "ue_L0": {
+  "glb": "C:\\Suresh\\Software\\Aamchi-Mumbai-Game\\docs\\workflows\\evidence\\hill-road\\greybox-map\\layers\\out\\ranwar-L0.glb",
+  "tag": "L0",
+  "dest": "/Game/Ranwar/L0",
+  "engine": "5.8.4-58902052+++UE5+Release-5.8",
+  "import_scene_returned": true,
+  "mode": "scene",
+  "import_s": 21.8,
+  "assets_by_class": {
+   "World": 1,
+   "MaterialInstanceConstant": 44,
+   "StaticMesh": 533,
+   "InterchangeSceneImportAsset": 1
+  },
+  "static_meshes": 533,
+  "mesh_triangles_unique": 25050,
+  "materials_bound": 44,
+  "material_instances_with_textures": 0,
+  "actors_total": 1801,
+  "static_mesh_actors": 1800,
+  "bounds_cm": {
+   "min": [
+    -26709,
+    -68116,
+    -24
+   ],
+   "max": [
+    38369,
+    23523,
+    6100
+   ]
+  },
+  "extent_m": [
+   650.8,
+   916.4,
+   61.2
+  ],
+  "level": "/Game/Ranwar/L0/Map_L0",
+  "total_s": 38.2
+ },
+ "ue_L5": {
+  "glb": "C:\\Suresh\\Software\\Aamchi-Mumbai-Game\\docs\\workflows\\evidence\\hill-road\\greybox-map\\layers\\out\\ranwar-L5.glb",
+  "tag": "L5",
+  "dest": "/Game/Ranwar/L5",
+  "engine": "5.8.4-58902052+++UE5+Release-5.8",
+  "import_scene_returned": true,
+  "mode": "scene",
+  "import_s": 212.6,
+  "assets_by_class": {
+   "World": 1,
+   "Texture2D": 79,
+   "MaterialInstanceConstant": 70,
+   "StaticMesh": 619,
+   "InterchangeSceneImportAsset": 1
+  },
+  "static_meshes": 619,
+  "mesh_triangles_unique": 73708,
+  "materials_bound": 70,
+  "material_instances_with_textures": 53,
+  "actors_total": 2101,
+  "static_mesh_actors": 2100,
+  "bounds_cm": {
+   "min": [
+    -26709,
+    -68116,
+    -6
+   ],
+   "max": [
+    38369,
+    23523,
+    6100
+   ]
+  },
+  "extent_m": [
+   650.8,
+   916.4,
+   61.1
+  ],
+  "level": "/Game/Ranwar/L5/Map_L5",
+  "total_s": 263.8,
+  "nanite_enabled_meshes": 619,
+  "mesh_triangles_note": "Nanite fallback-mesh triangles (probe after import); source triangles are in stats-L5.json",
+  "facade_fallback_triangles_probe": [
+   [
+    "L2_balconies",
+    true,
+    252
+   ],
+   [
+    "L2_doors",
+    true,
+    377
+   ],
+   [
+    "L2_grilles_and_railings",
+    true,
+    252
+   ],
+   [
+    "L2_rolling_shutters",
+    true,
+    989
+   ],
+   [
+    "L2_shop_fascias",
+    true,
+    873
+   ],
+   [
+    "L2_sills_and_chajjas",
+    true,
+    252
+   ],
+   [
+    "L2_window_frames",
+    true,
+    252
+   ],
+   [
+    "L2_window_glass",
+    true,
+    252
+   ],
+   [
+    "L2_wooden_shutters",
+    true,
+    2133
+   ]
+  ]
+ }
+}

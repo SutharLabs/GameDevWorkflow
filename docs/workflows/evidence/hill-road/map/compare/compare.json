@@ -1,0 +1,1831 @@
+{
+  "sources": {
+    "game_snapshot": "bandra-ranwar-modern-osm-2026-11-20 (osm_base 2026-11-20T01:19:21Z)",
+    "mirror_extract": "osm/bandra-wide.osm (overpass.private.coffee, osm_base 2026-07-15T15:22:01Z - OLDER than the game snapshot)",
+    "imagery": "Google Maps screenshots g1-g6, georeferenced to ~1 m RMS (study only)"
+  },
+  "hill_road": {
+    "game_way": {
+      "way": "1053511374",
+      "tags": {
+        "highway": "secondary",
+        "oneway": "yes"
+      }
+    },
+    "parallel_ways": [
+      {
+        "way": "31152564",
+        "tags": {
+          "highway": "secondary",
+          "oneway": "yes"
+        },
+        "length_m": 780.2,
+        "sep_from_game_carriageway_median_m": 8.2
+      },
+      {
+        "way": "552505788",
+        "tags": {
+          "highway": "secondary",
+          "oneway": "yes"
+        },
+        "length_m": 115.8,
+        "sep_from_game_carriageway_median_m": 7.42
+      },
+      {
+        "way": "552505789",
+        "tags": {
+          "highway": "secondary",
+          "oneway": "yes"
+        },
+        "length_m": 144.1,
+        "sep_from_game_carriageway_median_m": 7.86
+      },
+      {
+        "way": "783730705",
+        "tags": {
+          "highway": "residential",
+          "oneway": "yes",
+          "lanes": "1"
+        },
+        "length_m": 221.9,
+        "sep_from_game_carriageway_median_m": 135.94
+      },
+      {
+        "way": "1137489456",
+        "tags": {
+          "highway": "residential",
+          "oneway": "yes",
+          "lanes": "1"
+        },
+        "length_m": 223.3,
+        "sep_from_game_carriageway_median_m": 145.65
+      }
+    ]
+  },
+  "roads": [
+    {
+      "road": "Hill Road",
+      "game_width_m": 14.0,
+      "osm_way": "1053511374",
+      "osm_tags": {
+        "highway": "secondary",
+        "name": "Hill Road",
+        "oneway": "yes"
+      },
+      "game_nodes": 6,
+      "osm_nodes": 14,
+      "length_m": 507.0,
+      "simplification_max_dev_m": 1.23,
+      "imagery_samples": 87,
+      "imagery_centre_offset_median_m": 0.25,
+      "imagery_centre_offset_p90_abs_m": 9.45,
+      "imagery_band_width_median_m": 7.5
+    },
+    {
+      "road": "St Peter's Road",
+      "game_width_m": 10.0,
+      "osm_way": "31152959",
+      "osm_tags": {
+        "highway": "tertiary",
+        "name": "St Peter's Road",
+        "oneway": "no"
+      },
+      "game_nodes": 5,
+      "osm_nodes": 7,
+      "length_m": 159.2,
+      "simplification_max_dev_m": 0.35,
+      "imagery_samples": 17,
+      "imagery_centre_offset_median_m": 1.25,
+      "imagery_centre_offset_p90_abs_m": 9.2,
+      "imagery_band_width_median_m": 5.0
+    },
+    {
+      "road": "Waroda Road east",
+      "game_width_m": 8.0,
+      "osm_way": "31152970",
+      "osm_tags": {
+        "highway": "tertiary",
+        "name": "Waroda Road",
+        "oneway": "yes"
+      },
+      "game_nodes": 6,
+      "osm_nodes": 17,
+      "length_m": 245.9,
+      "simplification_max_dev_m": 2.92,
+      "imagery_samples": 37,
+      "imagery_centre_offset_median_m": 0.25,
+      "imagery_centre_offset_p90_abs_m": 2.3,
+      "imagery_band_width_median_m": 5.0
+    },
+    {
+      "road": "Waroda Road west",
+      "game_width_m": 8.0,
+      "osm_way": "431825049",
+      "osm_tags": {
+        "highway": "tertiary",
+        "name": "Waroda Road"
+      },
+      "game_nodes": 8,
+      "osm_nodes": 19,
+      "length_m": 274.8,
+      "simplification_max_dev_m": 1.29,
+      "imagery_samples": 41,
+      "imagery_centre_offset_median_m": -1.0,
+      "imagery_centre_offset_p90_abs_m": 3.75,
+      "imagery_band_width_median_m": 5.0
+    }
+  ],
+  "nagrana_gully": {
+    "game_nodes": 5,
+    "osm_nodes": 7,
+    "max_dev_m": 1.01,
+    "osm_tags": {
+      "highway": "footway",
+      "name": "Nagrana Lane",
+      "surface": "paving_stones"
+    }
+  },
+  "buildings": [
+    {
+      "way": 360291657,
+      "game_height_m": 12.2,
+      "osm_levels": null,
+      "osm_name": "Libra Tower",
+      "setback_xz_m": [
+        0.0,
+        0.0
+      ],
+      "setback_m": 0.0,
+      "setback_ground_dir": null,
+      "iou_game_vs_snapshot": 1.0,
+      "iou_snapshot_vs_mirror": 1.0,
+      "in_mirror": true,
+      "raw_poly_matches_snapshot_max_dev_m": 0.01
+    },
+    {
+      "way": 357472313,
+      "game_height_m": 6.1,
+      "osm_levels": null,
+      "osm_name": "Tony Stores",
+      "setback_xz_m": [
+        6.49,
+        0.3
+      ],
+      "setback_m": 6.5,
+      "setback_ground_dir": "S",
+      "iou_game_vs_snapshot": 0.209,
+      "iou_snapshot_vs_mirror": 1.0,
+      "in_mirror": true,
+      "raw_poly_matches_snapshot_max_dev_m": 0.0
+    },
+    {
+      "way": 255362189,
+      "game_height_m": 6.1,
+      "osm_levels": null,
+      "osm_name": null,
+      "setback_xz_m": [
+        0.0,
+        0.0
+      ],
+      "setback_m": 0.0,
+      "setback_ground_dir": null,
+      "iou_game_vs_snapshot": 1.0,
+      "iou_snapshot_vs_mirror": 1.0,
+      "in_mirror": true,
+      "raw_poly_matches_snapshot_max_dev_m": 0.01
+    },
+    {
+      "way": 360291662,
+      "game_height_m": 61.0,
+      "osm_levels": "20",
+      "osm_name": "Everest",
+      "setback_xz_m": [
+        0.0,
+        0.0
+      ],
+      "setback_m": 0.0,
+      "setback_ground_dir": null,
+      "iou_game_vs_snapshot": 1.0,
+      "iou_snapshot_vs_mirror": 1.0,
+      "in_mirror": true,
+      "raw_poly_matches_snapshot_max_dev_m": 0.01
+    },
+    {
+      "way": 255362056,
+      "game_height_m": 6.1,
+      "osm_levels": null,
+      "osm_name": null,
+      "setback_xz_m": [
+        0.0,
+        0.0
+      ],
+      "setback_m": 0.0,
+      "setback_ground_dir": null,
+      "iou_game_vs_snapshot": 1.0,
+      "iou_snapshot_vs_mirror": 1.0,
+      "in_mirror": true,
+      "raw_poly_matches_snapshot_max_dev_m": 0.01
+    },
+    {
+      "way": 360291667,
+      "game_height_m": 30.5,
+      "osm_levels": "10",
+      "osm_name": "Manek Manor",
+      "setback_xz_m": [
+        0.0,
+        0.0
+      ],
+      "setback_m": 0.0,
+      "setback_ground_dir": null,
+      "iou_game_vs_snapshot": 1.0,
+      "iou_snapshot_vs_mirror": 1.0,
+      "in_mirror": true,
+      "raw_poly_matches_snapshot_max_dev_m": 0.01
+    },
+    {
+      "way": 545621116,
+      "game_height_m": 6.1,
+      "osm_levels": null,
+      "osm_name": "Bandra Natraj CHS",
+      "setback_xz_m": [
+        0.0,
+        0.0
+      ],
+      "setback_m": 0.0,
+      "setback_ground_dir": null,
+      "iou_game_vs_snapshot": 1.0,
+      "iou_snapshot_vs_mirror": 1.0,
+      "in_mirror": true,
+      "raw_poly_matches_snapshot_max_dev_m": 0.01
+    },
+    {
+      "way": 545621118,
+      "game_height_m": 6.1,
+      "osm_levels": null,
+      "osm_name": null,
+      "setback_xz_m": [
+        0.0,
+        0.0
+      ],
+      "setback_m": 0.0,
+      "setback_ground_dir": null,
+      "iou_game_vs_snapshot": 0.994,
+      "iou_snapshot_vs_mirror": 1.0,
+      "in_mirror": true,
+      "raw_poly_matches_snapshot_max_dev_m": 0.01
+    },
+    {
+      "way": 913464162,
+      "game_height_m": 6.1,
+      "osm_levels": null,
+      "osm_name": null,
+      "setback_xz_m": [
+        0.0,
+        0.0
+      ],
+      "setback_m": 0.0,
+      "setback_ground_dir": null,
+      "iou_game_vs_snapshot": 1.0,
+      "iou_snapshot_vs_mirror": 1.0,
+      "in_mirror": true,
+      "raw_poly_matches_snapshot_max_dev_m": 0.01
+    },
+    {
+      "way": 1422164506,
+      "game_height_m": 6.1,
+      "osm_levels": null,
+      "osm_name": null,
+      "setback_xz_m": [
+        0.0,
+        0.0
+      ],
+      "setback_m": 0.0,
+      "setback_ground_dir": null,
+      "iou_game_vs_snapshot": 1.0,
+      "iou_snapshot_vs_mirror": 1.0,
+      "in_mirror": true,
+      "raw_poly_matches_snapshot_max_dev_m": 0.01
+    },
+    {
+      "way": 1422164508,
+      "game_height_m": 6.1,
+      "osm_levels": null,
+      "osm_name": null,
+      "setback_xz_m": [
+        0.0,
+        0.0
+      ],
+      "setback_m": 0.0,
+      "setback_ground_dir": null,
+      "iou_game_vs_snapshot": 1.0,
+      "iou_snapshot_vs_mirror": 1.0,
+      "in_mirror": true,
+      "raw_poly_matches_snapshot_max_dev_m": 0.01
+    },
+    {
+      "way": 356426009,
+      "game_height_m": 6.1,
+      "osm_levels": null,
+      "osm_name": null,
+      "setback_xz_m": [
+        0.0,
+        0.0
+      ],
+      "setback_m": 0.0,
+      "setback_ground_dir": null,
+      "iou_game_vs_snapshot": 1.0,
+      "iou_snapshot_vs_mirror": 1.0,
+      "in_mirror": true,
+      "raw_poly_matches_snapshot_max_dev_m": 0.01
+    },
+    {
+      "way": 792086693,
+      "game_height_m": 6.1,
+      "osm_levels": null,
+      "osm_name": null,
+      "setback_xz_m": [
+        0.0,
+        0.0
+      ],
+      "setback_m": 0.0,
+      "setback_ground_dir": null,
+      "iou_game_vs_snapshot": 1.0,
+      "iou_snapshot_vs_mirror": 1.0,
+      "in_mirror": true,
+      "raw_poly_matches_snapshot_max_dev_m": 0.01
+    },
+    {
+      "way": 913464146,
+      "game_height_m": 6.1,
+      "osm_levels": null,
+      "osm_name": null,
+      "setback_xz_m": [
+        0.0,
+        0.0
+      ],
+      "setback_m": 0.0,
+      "setback_ground_dir": null,
+      "iou_game_vs_snapshot": 1.0,
+      "iou_snapshot_vs_mirror": 1.0,
+      "in_mirror": true,
+      "raw_poly_matches_snapshot_max_dev_m": 0.0
+    },
+    {
+      "way": 357472050,
+      "game_height_m": 6.1,
+      "osm_levels": null,
+      "osm_name": "Scarlett Heritage",
+      "setback_xz_m": [
+        0.0,
+        0.0
+      ],
+      "setback_m": 0.0,
+      "setback_ground_dir": null,
+      "iou_game_vs_snapshot": 1.0,
+      "iou_snapshot_vs_mirror": 1.0,
+      "in_mirror": true,
+      "raw_poly_matches_snapshot_max_dev_m": 0.01
+    },
+    {
+      "way": 636625091,
+      "game_height_m": 6.1,
+      "osm_levels": null,
+      "osm_name": null,
+      "setback_xz_m": [
+        0.0,
+        0.0
+      ],
+      "setback_m": 0.0,
+      "setback_ground_dir": null,
+      "iou_game_vs_snapshot": 1.0,
+      "iou_snapshot_vs_mirror": 1.0,
+      "in_mirror": true,
+      "raw_poly_matches_snapshot_max_dev_m": 0.01
+    },
+    {
+      "way": 913464141,
+      "game_height_m": 6.1,
+      "osm_levels": null,
+      "osm_name": null,
+      "setback_xz_m": [
+        0.0,
+        0.0
+      ],
+      "setback_m": 0.0,
+      "setback_ground_dir": null,
+      "iou_game_vs_snapshot": 0.994,
+      "iou_snapshot_vs_mirror": 1.0,
+      "in_mirror": true,
+      "raw_poly_matches_snapshot_max_dev_m": 0.01
+    },
+    {
+      "way": 913464153,
+      "game_height_m": 6.1,
+      "osm_levels": null,
+      "osm_name": "Annie Villa",
+      "setback_xz_m": [
+        0.0,
+        0.0
+      ],
+      "setback_m": 0.0,
+      "setback_ground_dir": null,
+      "iou_game_vs_snapshot": 0.994,
+      "iou_snapshot_vs_mirror": 1.0,
+      "in_mirror": true,
+      "raw_poly_matches_snapshot_max_dev_m": 0.01
+    },
+    {
+      "way": 792086717,
+      "game_height_m": 6.1,
+      "osm_levels": null,
+      "osm_name": null,
+      "setback_xz_m": [
+        0.0,
+        0.0
+      ],
+      "setback_m": 0.0,
+      "setback_ground_dir": null,
+      "iou_game_vs_snapshot": 0.988,
+      "iou_snapshot_vs_mirror": 1.0,
+      "in_mirror": true,
+      "raw_poly_matches_snapshot_max_dev_m": 0.01
+    },
+    {
+      "way": 1019698306,
+      "game_height_m": 6.1,
+      "osm_levels": null,
+      "osm_name": null,
+      "setback_xz_m": [
+        0.0,
+        0.0
+      ],
+      "setback_m": 0.0,
+      "setback_ground_dir": null,
+      "iou_game_vs_snapshot": 0.988,
+      "iou_snapshot_vs_mirror": 1.0,
+      "in_mirror": true,
+      "raw_poly_matches_snapshot_max_dev_m": 0.0
+    },
+    {
+      "way": 792086722,
+      "game_height_m": 6.1,
+      "osm_levels": null,
+      "osm_name": null,
+      "setback_xz_m": [
+        0.0,
+        0.0
+      ],
+      "setback_m": 0.0,
+      "setback_ground_dir": null,
+      "iou_game_vs_snapshot": 1.0,
+      "iou_snapshot_vs_mirror": 1.0,
+      "in_mirror": true,
+      "raw_poly_matches_snapshot_max_dev_m": 0.0
+    },
+    {
+      "way": 792086721,
+      "game_height_m": 6.1,
+      "osm_levels": null,
+      "osm_name": null,
+      "setback_xz_m": [
+        0.0,
+        0.0
+      ],
+      "setback_m": 0.0,
+      "setback_ground_dir": null,
+      "iou_game_vs_snapshot": 0.995,
+      "iou_snapshot_vs_mirror": 1.0,
+      "in_mirror": true,
+      "raw_poly_matches_snapshot_max_dev_m": 0.01
+    },
+    {
+      "way": 357472197,
+      "game_height_m": 6.1,
+      "osm_levels": null,
+      "osm_name": "Concrete Heritage",
+      "setback_xz_m": [
+        0.0,
+        0.0
+      ],
+      "setback_m": 0.0,
+      "setback_ground_dir": null,
+      "iou_game_vs_snapshot": 1.0,
+      "iou_snapshot_vs_mirror": 1.0,
+      "in_mirror": true,
+      "raw_poly_matches_snapshot_max_dev_m": 0.0
+    },
+    {
+      "way": 357472255,
+      "game_height_m": 6.1,
+      "osm_levels": null,
+      "osm_name": null,
+      "setback_xz_m": [
+        0.0,
+        0.0
+      ],
+      "setback_m": 0.0,
+      "setback_ground_dir": null,
+      "iou_game_vs_snapshot": 1.0,
+      "iou_snapshot_vs_mirror": 1.0,
+      "in_mirror": true,
+      "raw_poly_matches_snapshot_max_dev_m": 0.01
+    },
+    {
+      "way": 545339675,
+      "game_height_m": 6.1,
+      "osm_levels": null,
+      "osm_name": null,
+      "setback_xz_m": [
+        6.19,
+        0.28
+      ],
+      "setback_m": 6.2,
+      "setback_ground_dir": "S",
+      "iou_game_vs_snapshot": 0.212,
+      "iou_snapshot_vs_mirror": 1.0,
+      "in_mirror": true,
+      "raw_poly_matches_snapshot_max_dev_m": 0.0
+    },
+    {
+      "way": 1421889468,
+      "game_height_m": 3.05,
+      "osm_levels": "1",
+      "osm_name": "Bharmal House",
+      "setback_xz_m": [
+        5.09,
+        0.23
+      ],
+      "setback_m": 5.1,
+      "setback_ground_dir": "S",
+      "iou_game_vs_snapshot": 0.067,
+      "iou_snapshot_vs_mirror": 1.0,
+      "in_mirror": true,
+      "raw_poly_matches_snapshot_max_dev_m": 0.01
+    },
+    {
+      "way": 1421889469,
+      "game_height_m": 6.1,
+      "osm_levels": null,
+      "osm_name": null,
+      "setback_xz_m": [
+        4.6,
+        0.21
+      ],
+      "setback_m": 4.6,
+      "setback_ground_dir": "S",
+      "iou_game_vs_snapshot": 0.115,
+      "iou_snapshot_vs_mirror": 1.0,
+      "in_mirror": true,
+      "raw_poly_matches_snapshot_max_dev_m": 0.0
+    },
+    {
+      "way": 1421889470,
+      "game_height_m": 6.1,
+      "osm_levels": null,
+      "osm_name": null,
+      "setback_xz_m": [
+        4.19,
+        0.33
+      ],
+      "setback_m": 4.2,
+      "setback_ground_dir": "S",
+      "iou_game_vs_snapshot": 0.023,
+      "iou_snapshot_vs_mirror": 1.0,
+      "in_mirror": true,
+      "raw_poly_matches_snapshot_max_dev_m": 0.0
+    },
+    {
+      "way": 913464143,
+      "game_height_m": 6.1,
+      "osm_levels": null,
+      "osm_name": null,
+      "setback_xz_m": [
+        4.19,
+        0.33
+      ],
+      "setback_m": 4.2,
+      "setback_ground_dir": "S",
+      "iou_game_vs_snapshot": 0.383,
+      "iou_snapshot_vs_mirror": 1.0,
+      "in_mirror": true,
+      "raw_poly_matches_snapshot_max_dev_m": 0.0
+    },
+    {
+      "way": 1421889467,
+      "game_height_m": 6.1,
+      "osm_levels": null,
+      "osm_name": null,
+      "setback_xz_m": [
+        3.69,
+        0.29
+      ],
+      "setback_m": 3.7,
+      "setback_ground_dir": "S",
+      "iou_game_vs_snapshot": 0.377,
+      "iou_snapshot_vs_mirror": 1.0,
+      "in_mirror": true,
+      "raw_poly_matches_snapshot_max_dev_m": 0.0
+    },
+    {
+      "way": 913464139,
+      "game_height_m": 6.1,
+      "osm_levels": null,
+      "osm_name": null,
+      "setback_xz_m": [
+        4.19,
+        0.33
+      ],
+      "setback_m": 4.2,
+      "setback_ground_dir": "S",
+      "iou_game_vs_snapshot": 0.365,
+      "iou_snapshot_vs_mirror": 1.0,
+      "in_mirror": true,
+      "raw_poly_matches_snapshot_max_dev_m": 0.01
+    },
+    {
+      "way": 792086691,
+      "game_height_m": 6.1,
+      "osm_levels": null,
+      "osm_name": null,
+      "setback_xz_m": [
+        2.95,
+        -4.19
+      ],
+      "setback_m": 5.12,
+      "setback_ground_dir": "SE",
+      "iou_game_vs_snapshot": 0.082,
+      "iou_snapshot_vs_mirror": 1.0,
+      "in_mirror": true,
+      "raw_poly_matches_snapshot_max_dev_m": 0.0
+    },
+    {
+      "way": 636625088,
+      "game_height_m": 6.1,
+      "osm_levels": null,
+      "osm_name": null,
+      "setback_xz_m": [
+        4.2,
+        0.19
+      ],
+      "setback_m": 4.2,
+      "setback_ground_dir": "S",
+      "iou_game_vs_snapshot": 0.315,
+      "iou_snapshot_vs_mirror": 1.0,
+      "in_mirror": true,
+      "raw_poly_matches_snapshot_max_dev_m": 0.01
+    },
+    {
+      "way": 792086729,
+      "game_height_m": 6.1,
+      "osm_levels": null,
+      "osm_name": "Vasudev",
+      "setback_xz_m": [
+        -4.1,
+        -0.82
+      ],
+      "setback_m": 4.18,
+      "setback_ground_dir": "N",
+      "iou_game_vs_snapshot": 0.499,
+      "iou_snapshot_vs_mirror": 1.0,
+      "in_mirror": true,
+      "raw_poly_matches_snapshot_max_dev_m": 0.0
+    },
+    {
+      "way": 357472206,
+      "game_height_m": 6.1,
+      "osm_levels": null,
+      "osm_name": "DS Building",
+      "setback_xz_m": [
+        -4.51,
+        -0.92
+      ],
+      "setback_m": 4.6,
+      "setback_ground_dir": "N",
+      "iou_game_vs_snapshot": 0.463,
+      "iou_snapshot_vs_mirror": 1.0,
+      "in_mirror": true,
+      "raw_poly_matches_snapshot_max_dev_m": 0.01
+    },
+    {
+      "way": 792086728,
+      "game_height_m": 6.1,
+      "osm_levels": null,
+      "osm_name": null,
+      "setback_xz_m": [
+        -4.16,
+        -0.4
+      ],
+      "setback_m": 4.18,
+      "setback_ground_dir": "N",
+      "iou_game_vs_snapshot": 0.453,
+      "iou_snapshot_vs_mirror": 1.0,
+      "in_mirror": true,
+      "raw_poly_matches_snapshot_max_dev_m": 0.01
+    },
+    {
+      "way": 792086727,
+      "game_height_m": 6.1,
+      "osm_levels": null,
+      "osm_name": null,
+      "setback_xz_m": [
+        -3.48,
+        -0.34
+      ],
+      "setback_m": 3.5,
+      "setback_ground_dir": "N",
+      "iou_game_vs_snapshot": 0.433,
+      "iou_snapshot_vs_mirror": 1.0,
+      "in_mirror": true,
+      "raw_poly_matches_snapshot_max_dev_m": 0.01
+    },
+    {
+      "way": 792086726,
+      "game_height_m": 6.1,
+      "osm_levels": null,
+      "osm_name": null,
+      "setback_xz_m": [
+        -2.99,
+        -0.29
+      ],
+      "setback_m": 3.0,
+      "setback_ground_dir": "N",
+      "iou_game_vs_snapshot": 0.624,
+      "iou_snapshot_vs_mirror": 1.0,
+      "in_mirror": true,
+      "raw_poly_matches_snapshot_max_dev_m": 0.01
+    }
+  ],
+  "meena": {
+    "nearest_osm_building": "255362104",
+    "iou": 1.0
+  },
+  "anchors": [
+    {
+      "id": "A",
+      "label": "Hill Road / Waroda Road",
+      "node": "346633397",
+      "layout_json_vs_projection_m": 0.0,
+      "snapshot_vs_mirror_shift_m": 0.0
+    },
+    {
+      "id": "B",
+      "label": "Hill Road / St Peter's Road",
+      "node": "9681688973",
+      "layout_json_vs_projection_m": 0.0,
+      "snapshot_vs_mirror_shift_m": 0.0
+    },
+    {
+      "id": "C",
+      "label": "Waroda / Chapel / St Peter's Road junction",
+      "node": "346620827",
+      "layout_json_vs_projection_m": 0.0,
+      "snapshot_vs_mirror_shift_m": 0.0
+    },
+    {
+      "id": "D",
+      "label": "Waroda Road / Veronica Road",
+      "node": "346621512",
+      "layout_json_vs_projection_m": 0.0,
+      "snapshot_vs_mirror_shift_m": 0.0
+    },
+    {
+      "id": "E",
+      "label": "Nagrana Lane / Waroda Road",
+      "node": "347181270",
+      "layout_json_vs_projection_m": 0.01,
+      "snapshot_vs_mirror_shift_m": 0.0
+    },
+    {
+      "id": "F",
+      "label": "Nagrana Lane / Hill Road",
+      "node": "10242737039",
+      "layout_json_vs_projection_m": 0.0,
+      "snapshot_vs_mirror_shift_m": 0.0
+    }
+  ],
+  "landmark_points": [
+    {
+      "point": "St Peter's Church (landmark)",
+      "osm_way": "511064344",
+      "dist_to_osm_centroid_m": 0.0,
+      "inside_osm_polygon": true
+    },
+    {
+      "point": "Meena (landmark point)",
+      "inside_meena_polygon": true
+    },
+    {
+      "point": "Waroda cross",
+      "dist_to_anchor_E_m": 26.1,
+      "dist_to_waroda_way_m": 1.33
+    },
+    {
+      "point": "Holy Family Hospital (facility)",
+      "osm_way": "31213763",
+      "dist_to_osm_centroid_m": 20.6,
+      "inside_osm_polygon": true
+    },
+    {
+      "point": "Arrival bus stop (facility)",
+      "dist_to_nearest_osm_bus_stop_m": null,
+      "dist_to_hill_road_game_carriageway_m": 2.5,
+      "dist_to_other_carriageway_m": 8.33
+    }
+  ],
+  "unmodelled_streets_in_district": [
+    {
+      "way": "31152564",
+      "name": "Hill Road",
+      "highway": "secondary",
+      "oneway": "yes",
+      "len_in_district_m": 544.5,
+      "game_stub": false
+    },
+    {
+      "way": "411094964",
+      "name": "Chapel Road",
+      "highway": "tertiary",
+      "oneway": "yes",
+      "len_in_district_m": 329.4,
+      "game_stub": true
+    },
+    {
+      "way": "31151917",
+      "name": "St Roque Road",
+      "highway": "tertiary",
+      "oneway": "no",
+      "len_in_district_m": 261.5,
+      "game_stub": false
+    },
+    {
+      "way": "31151962",
+      "name": "Veronica Road",
+      "highway": "residential",
+      "oneway": "yes",
+      "len_in_district_m": 204.5,
+      "game_stub": false
+    },
+    {
+      "way": "699621011",
+      "name": "(unnamed)",
+      "highway": "service",
+      "oneway": "yes",
+      "len_in_district_m": 189.1,
+      "game_stub": true
+    },
+    {
+      "way": "1497360424",
+      "name": "(unnamed)",
+      "highway": "residential",
+      "oneway": null,
+      "len_in_district_m": 166.5,
+      "game_stub": false
+    },
+    {
+      "way": "1474060725",
+      "name": "(unnamed)",
+      "highway": "residential",
+      "oneway": null,
+      "len_in_district_m": 150.5,
+      "game_stub": false
+    },
+    {
+      "way": "552505789",
+      "name": "Hill Road",
+      "highway": "secondary",
+      "oneway": "yes",
+      "len_in_district_m": 144.1,
+      "game_stub": false
+    },
+    {
+      "way": "1138068678",
+      "name": "(unnamed)",
+      "highway": "footway",
+      "oneway": null,
+      "len_in_district_m": 141.7,
+      "game_stub": true
+    },
+    {
+      "way": "431825429",
+      "name": "(unnamed)",
+      "highway": "footway",
+      "oneway": null,
+      "len_in_district_m": 140.6,
+      "game_stub": false
+    },
+    {
+      "way": "1553346698",
+      "name": "(unnamed)",
+      "highway": "service",
+      "oneway": null,
+      "len_in_district_m": 140.5,
+      "game_stub": false
+    },
+    {
+      "way": "1171063692",
+      "name": "Manuel Gonsalves Road",
+      "highway": "secondary",
+      "oneway": "yes",
+      "len_in_district_m": 138.6,
+      "game_stub": false
+    },
+    {
+      "way": "31217225",
+      "name": "(unnamed)",
+      "highway": "footway",
+      "oneway": null,
+      "len_in_district_m": 135.5,
+      "game_stub": true
+    },
+    {
+      "way": "31217233",
+      "name": "(unnamed)",
+      "highway": "tertiary",
+      "oneway": null,
+      "len_in_district_m": 133.9,
+      "game_stub": false
+    },
+    {
+      "way": "31214579",
+      "name": "Somnath Lane",
+      "highway": "residential",
+      "oneway": null,
+      "len_in_district_m": 128.3,
+      "game_stub": false
+    },
+    {
+      "way": "31193315",
+      "name": "St. Paul Road",
+      "highway": "tertiary",
+      "oneway": "yes",
+      "len_in_district_m": 119.8,
+      "game_stub": false
+    },
+    {
+      "way": "237025773",
+      "name": "(unnamed)",
+      "highway": "service",
+      "oneway": "yes",
+      "len_in_district_m": 114.3,
+      "game_stub": false
+    },
+    {
+      "way": "31153165",
+      "name": "Veronica Street",
+      "highway": "tertiary",
+      "oneway": "yes",
+      "len_in_district_m": 110.4,
+      "game_stub": false
+    },
+    {
+      "way": "31196297",
+      "name": "St. Andrews Road",
+      "highway": "residential",
+      "oneway": "yes",
+      "len_in_district_m": 106.7,
+      "game_stub": false
+    },
+    {
+      "way": "1497355966",
+      "name": "(unnamed)",
+      "highway": "residential",
+      "oneway": null,
+      "len_in_district_m": 95.1,
+      "game_stub": false
+    },
+    {
+      "way": "1473505833",
+      "name": "(unnamed)",
+      "highway": "residential",
+      "oneway": null,
+      "len_in_district_m": 94.5,
+      "game_stub": false
+    },
+    {
+      "way": "1125525693",
+      "name": "(unnamed)",
+      "highway": "footway",
+      "oneway": null,
+      "len_in_district_m": 90.7,
+      "game_stub": false
+    },
+    {
+      "way": "438775868",
+      "name": "(unnamed)",
+      "highway": "residential",
+      "oneway": null,
+      "len_in_district_m": 90.4,
+      "game_stub": false
+    },
+    {
+      "way": "1104469028",
+      "name": "(unnamed)",
+      "highway": "tertiary",
+      "oneway": null,
+      "len_in_district_m": 89.7,
+      "game_stub": false
+    },
+    {
+      "way": "1190952322",
+      "name": "(unnamed)",
+      "highway": "residential",
+      "oneway": "no",
+      "len_in_district_m": 89.1,
+      "game_stub": true
+    },
+    {
+      "way": "431750135",
+      "name": "Veronica Street",
+      "highway": "tertiary",
+      "oneway": "yes",
+      "len_in_district_m": 84.1,
+      "game_stub": false
+    },
+    {
+      "way": "1575931199",
+      "name": "(unnamed)",
+      "highway": "footway",
+      "oneway": null,
+      "len_in_district_m": 84.0,
+      "game_stub": false
+    },
+    {
+      "way": "31151946",
+      "name": "Bazar Road",
+      "highway": "residential",
+      "oneway": "yes",
+      "len_in_district_m": 82.1,
+      "game_stub": true
+    },
+    {
+      "way": "1421889447",
+      "name": "(unnamed)",
+      "highway": "residential",
+      "oneway": "no",
+      "len_in_district_m": 79.1,
+      "game_stub": false
+    },
+    {
+      "way": "1474060724",
+      "name": "(unnamed)",
+      "highway": "residential",
+      "oneway": null,
+      "len_in_district_m": 77.2,
+      "game_stub": false
+    },
+    {
+      "way": "31184695",
+      "name": "General Arun Kumar Vaidya Marg",
+      "highway": "residential",
+      "oneway": "no",
+      "len_in_district_m": 72.6,
+      "game_stub": false
+    },
+    {
+      "way": "31217241",
+      "name": "(unnamed)",
+      "highway": "footway",
+      "oneway": null,
+      "len_in_district_m": 72.3,
+      "game_stub": false
+    },
+    {
+      "way": "31217228",
+      "name": "Church Street",
+      "highway": "living_street",
+      "oneway": "no",
+      "len_in_district_m": 72.1,
+      "game_stub": false
+    },
+    {
+      "way": "1497361344",
+      "name": "(unnamed)",
+      "highway": "residential",
+      "oneway": null,
+      "len_in_district_m": 69.2,
+      "game_stub": true
+    },
+    {
+      "way": "1497361343",
+      "name": "(unnamed)",
+      "highway": "residential",
+      "oneway": null,
+      "len_in_district_m": 64.2,
+      "game_stub": true
+    },
+    {
+      "way": "31193497",
+      "name": "Chimbai Road",
+      "highway": "residential",
+      "oneway": "yes",
+      "len_in_district_m": 61.5,
+      "game_stub": false
+    },
+    {
+      "way": "31201838",
+      "name": "(unnamed)",
+      "highway": "residential",
+      "oneway": null,
+      "len_in_district_m": 61.0,
+      "game_stub": false
+    },
+    {
+      "way": "237025772",
+      "name": "(unnamed)",
+      "highway": "service",
+      "oneway": "yes",
+      "len_in_district_m": 56.5,
+      "game_stub": false
+    },
+    {
+      "way": "31193841",
+      "name": "Manuel Gonsalves Road",
+      "highway": "secondary",
+      "oneway": "yes",
+      "len_in_district_m": 54.3,
+      "game_stub": false
+    },
+    {
+      "way": "1119898200",
+      "name": "(unnamed)",
+      "highway": "service",
+      "oneway": null,
+      "len_in_district_m": 54.3,
+      "game_stub": false
+    },
+    {
+      "way": "1421889465",
+      "name": "(unnamed)",
+      "highway": "footway",
+      "oneway": null,
+      "len_in_district_m": 50.0,
+      "game_stub": false
+    },
+    {
+      "way": "1190952608",
+      "name": "(unnamed)",
+      "highway": "residential",
+      "oneway": null,
+      "len_in_district_m": 49.7,
+      "game_stub": false
+    },
+    {
+      "way": "1421889448",
+      "name": "(unnamed)",
+      "highway": "footway",
+      "oneway": null,
+      "len_in_district_m": 48.9,
+      "game_stub": false
+    },
+    {
+      "way": "437250545",
+      "name": "(unnamed)",
+      "highway": "residential",
+      "oneway": null,
+      "len_in_district_m": 46.5,
+      "game_stub": false
+    },
+    {
+      "way": "1472008269",
+      "name": "(unnamed)",
+      "highway": "residential",
+      "oneway": null,
+      "len_in_district_m": 45.9,
+      "game_stub": false
+    },
+    {
+      "way": "1421696035",
+      "name": "(unnamed)",
+      "highway": "footway",
+      "oneway": null,
+      "len_in_district_m": 44.4,
+      "game_stub": false
+    },
+    {
+      "way": "1236536845",
+      "name": "(unnamed)",
+      "highway": "residential",
+      "oneway": null,
+      "len_in_district_m": 43.9,
+      "game_stub": false
+    },
+    {
+      "way": "1497355965",
+      "name": "(unnamed)",
+      "highway": "residential",
+      "oneway": null,
+      "len_in_district_m": 42.4,
+      "game_stub": false
+    },
+    {
+      "way": "1334578716",
+      "name": "(unnamed)",
+      "highway": "footway",
+      "oneway": null,
+      "len_in_district_m": 38.3,
+      "game_stub": false
+    },
+    {
+      "way": "1472015931",
+      "name": "(unnamed)",
+      "highway": "living_street",
+      "oneway": null,
+      "len_in_district_m": 37.3,
+      "game_stub": false
+    },
+    {
+      "way": "1222612282",
+      "name": "(unnamed)",
+      "highway": "footway",
+      "oneway": null,
+      "len_in_district_m": 36.2,
+      "game_stub": false
+    },
+    {
+      "way": "544807229",
+      "name": "(unnamed)",
+      "highway": "service",
+      "oneway": null,
+      "len_in_district_m": 36.0,
+      "game_stub": false
+    },
+    {
+      "way": "1472031604",
+      "name": "(unnamed)",
+      "highway": "residential",
+      "oneway": null,
+      "len_in_district_m": 35.1,
+      "game_stub": false
+    },
+    {
+      "way": "31938654",
+      "name": "(unnamed)",
+      "highway": "residential",
+      "oneway": "no",
+      "len_in_district_m": 33.8,
+      "game_stub": false
+    },
+    {
+      "way": "1472031603",
+      "name": "(unnamed)",
+      "highway": "residential",
+      "oneway": null,
+      "len_in_district_m": 32.9,
+      "game_stub": false
+    },
+    {
+      "way": "31153167",
+      "name": "(unnamed)",
+      "highway": "footway",
+      "oneway": null,
+      "len_in_district_m": 32.6,
+      "game_stub": false
+    },
+    {
+      "way": "1474060726",
+      "name": "(unnamed)",
+      "highway": "residential",
+      "oneway": null,
+      "len_in_district_m": 32.2,
+      "game_stub": false
+    },
+    {
+      "way": "701721270",
+      "name": "Veronica Road",
+      "highway": "tertiary",
+      "oneway": "yes",
+      "len_in_district_m": 31.1,
+      "game_stub": false
+    },
+    {
+      "way": "1421601970",
+      "name": "(unnamed)",
+      "highway": "residential",
+      "oneway": "no",
+      "len_in_district_m": 28.6,
+      "game_stub": false
+    },
+    {
+      "way": "1497283754",
+      "name": "(unnamed)",
+      "highway": "service",
+      "oneway": null,
+      "len_in_district_m": 27.1,
+      "game_stub": false
+    },
+    {
+      "way": "1119898194",
+      "name": "(unnamed)",
+      "highway": "footway",
+      "oneway": null,
+      "len_in_district_m": 26.5,
+      "game_stub": false
+    },
+    {
+      "way": "1472015927",
+      "name": "(unnamed)",
+      "highway": "residential",
+      "oneway": null,
+      "len_in_district_m": 26.4,
+      "game_stub": false
+    },
+    {
+      "way": "1421601971",
+      "name": "(unnamed)",
+      "highway": "service",
+      "oneway": null,
+      "len_in_district_m": 26.3,
+      "game_stub": false
+    },
+    {
+      "way": "1304415629",
+      "name": "(unnamed)",
+      "highway": "residential",
+      "oneway": null,
+      "len_in_district_m": 25.0,
+      "game_stub": false
+    },
+    {
+      "way": "1421613462",
+      "name": "(unnamed)",
+      "highway": "service",
+      "oneway": null,
+      "len_in_district_m": 24.6,
+      "game_stub": false
+    },
+    {
+      "way": "1423339102",
+      "name": "(unnamed)",
+      "highway": "footway",
+      "oneway": null,
+      "len_in_district_m": 23.0,
+      "game_stub": false
+    },
+    {
+      "way": "1472015925",
+      "name": "(unnamed)",
+      "highway": "residential",
+      "oneway": null,
+      "len_in_district_m": 21.4,
+      "game_stub": false
+    },
+    {
+      "way": "31151958",
+      "name": "Veronica Road",
+      "highway": "tertiary",
+      "oneway": "yes",
+      "len_in_district_m": 20.8,
+      "game_stub": false
+    },
+    {
+      "way": "1517560397",
+      "name": "(unnamed)",
+      "highway": "residential",
+      "oneway": null,
+      "len_in_district_m": 19.8,
+      "game_stub": false
+    },
+    {
+      "way": "552505788",
+      "name": "Hill Road",
+      "highway": "secondary",
+      "oneway": "yes",
+      "len_in_district_m": 19.4,
+      "game_stub": false
+    },
+    {
+      "way": "1472015929",
+      "name": "(unnamed)",
+      "highway": "residential",
+      "oneway": "no",
+      "len_in_district_m": 16.3,
+      "game_stub": false
+    },
+    {
+      "way": "1517560396",
+      "name": "(unnamed)",
+      "highway": "residential",
+      "oneway": null,
+      "len_in_district_m": 16.1,
+      "game_stub": false
+    },
+    {
+      "way": "1473505834",
+      "name": "(unnamed)",
+      "highway": "residential",
+      "oneway": null,
+      "len_in_district_m": 15.2,
+      "game_stub": false
+    }
+  ],
+  "snapshot_vs_mirror": {
+    "highway": {
+      "snapshot": 221,
+      "mirror": 212,
+      "only_snapshot": 11,
+      "only_mirror": 2,
+      "geometry_changed": 10,
+      "tags_changed": 44,
+      "only_snapshot_named": [
+        "Byramji Jeejeebhoy Road",
+        "Chapel Road",
+        "K C Marg",
+        "Mount Carmel Road",
+        "Rebello Road",
+        "Saint Sebastian Road"
+      ]
+    },
+    "building": {
+      "snapshot": 539,
+      "mirror": 538,
+      "only_snapshot": 1,
+      "only_mirror": 0,
+      "geometry_changed": 0,
+      "tags_changed": 8,
+      "only_snapshot_named": []
+    }
+  },
+  "corridors": {
+    "Hill Road": {
+      "left_face_m": {
+        "n": 73,
+        "p10": 12.9,
+        "median": 17.9,
+        "p90": 23.9
+      },
+      "right_face_m": {
+        "n": 81,
+        "p10": 4.2,
+        "median": 8.4,
+        "p90": 18.4
+      },
+      "face_to_face_m": {
+        "n": 41,
+        "p10": 24.8,
+        "median": 27.6,
+        "p90": 38.1
+      },
+      "game_corridor_m": 18.6,
+      "game_road_m": 14.0
+    },
+    "St Peter's Road": {
+      "left_face_m": {
+        "n": 20,
+        "p10": 10.3,
+        "median": 11.5,
+        "p90": 12.7
+      },
+      "right_face_m": {
+        "n": 14,
+        "p10": 3.7,
+        "median": 5.6,
+        "p90": 15.4
+      },
+      "face_to_face_m": {
+        "n": 7,
+        "p10": 15.7,
+        "median": 16.6,
+        "p90": 30.0
+      },
+      "game_corridor_m": 14.6,
+      "game_road_m": 10.0
+    },
+    "Waroda Road east": {
+      "left_face_m": {
+        "n": 64,
+        "p10": 1.7,
+        "median": 2.8,
+        "p90": 12.0
+      },
+      "right_face_m": {
+        "n": 50,
+        "p10": 2.8,
+        "median": 10.5,
+        "p90": 13.8
+      },
+      "face_to_face_m": {
+        "n": 41,
+        "p10": 5.5,
+        "median": 12.4,
+        "p90": 24.4
+      },
+      "game_corridor_m": 12.6,
+      "game_road_m": 8.0
+    },
+    "Waroda Road west": {
+      "left_face_m": {
+        "n": 79,
+        "p10": 2.3,
+        "median": 6.8,
+        "p90": 17.3
+      },
+      "right_face_m": {
+        "n": 68,
+        "p10": 3.0,
+        "median": 7.1,
+        "p90": 20.0
+      },
+      "face_to_face_m": {
+        "n": 61,
+        "p10": 5.9,
+        "median": 15.3,
+        "p90": 30.5
+      },
+      "game_corridor_m": 12.6,
+      "game_road_m": 8.0
+    },
+    "Hill Road (true midline)": {
+      "left_face_m": {
+        "n": 58,
+        "p10": 9.4,
+        "median": 13.4,
+        "p90": 21.0
+      },
+      "right_face_m": {
+        "n": 62,
+        "p10": 9.0,
+        "median": 12.4,
+        "p90": 22.5
+      },
+      "face_to_face_m": {
+        "n": 29,
+        "p10": 25.7,
+        "median": 27.3,
+        "p90": 37.7
+      },
+      "note": "measured from the midline between both Hill Road carriageways (ways 1053511374 + 31152564)"
+    },
+    "Hill Road carriageway separation_m": {
+      "median": 7.5
+    }
+  },
+  "unmodelled_named_streets": {
+    "Hill Road": {
+      "highway": [
+        "secondary"
+      ],
+      "oneway": [
+        "yes"
+      ],
+      "len_in_district_m": 708.0,
+      "ways": [
+        "31152564",
+        "552505788",
+        "552505789"
+      ]
+    },
+    "Chapel Road": {
+      "highway": [
+        "tertiary"
+      ],
+      "oneway": [
+        "yes"
+      ],
+      "len_in_district_m": 329.4,
+      "ways": [
+        "411094964"
+      ]
+    },
+    "St Roque Road": {
+      "highway": [
+        "tertiary"
+      ],
+      "oneway": [
+        "no"
+      ],
+      "len_in_district_m": 261.5,
+      "ways": [
+        "31151917"
+      ]
+    },
+    "Veronica Road": {
+      "highway": [
+        "residential",
+        "tertiary"
+      ],
+      "oneway": [
+        "yes"
+      ],
+      "len_in_district_m": 256.5,
+      "ways": [
+        "31151958",
+        "31151962",
+        "701721270"
+      ]
+    },
+    "Veronica Street": {
+      "highway": [
+        "tertiary"
+      ],
+      "oneway": [
+        "yes"
+      ],
+      "len_in_district_m": 194.5,
+      "ways": [
+        "31153165",
+        "431750135"
+      ]
+    },
+    "Manuel Gonsalves Road": {
+      "highway": [
+        "secondary"
+      ],
+      "oneway": [
+        "yes"
+      ],
+      "len_in_district_m": 193.0,
+      "ways": [
+        "31193841",
+        "1171063692"
+      ]
+    },
+    "Somnath Lane": {
+      "highway": [
+        "residential"
+      ],
+      "oneway": [
+        "no"
+      ],
+      "len_in_district_m": 128.3,
+      "ways": [
+        "31214579"
+      ]
+    },
+    "St. Paul Road": {
+      "highway": [
+        "tertiary"
+      ],
+      "oneway": [
+        "yes"
+      ],
+      "len_in_district_m": 119.8,
+      "ways": [
+        "31193315"
+      ]
+    },
+    "St. Andrews Road": {
+      "highway": [
+        "residential"
+      ],
+      "oneway": [
+        "yes"
+      ],
+      "len_in_district_m": 106.7,
+      "ways": [
+        "31196297"
+      ]
+    },
+    "Bazar Road": {
+      "highway": [
+        "residential"
+      ],
+      "oneway": [
+        "yes"
+      ],
+      "len_in_district_m": 82.1,
+      "ways": [
+        "31151946"
+      ]
+    },
+    "General Arun Kumar Vaidya Marg": {
+      "highway": [
+        "residential"
+      ],
+      "oneway": [
+        "no"
+      ],
+      "len_in_district_m": 72.6,
+      "ways": [
+        "31184695"
+      ]
+    },
+    "Church Street": {
+      "highway": [
+        "living_street"
+      ],
+      "oneway": [
+        "no"
+      ],
+      "len_in_district_m": 72.1,
+      "ways": [
+        "31217228"
+      ]
+    },
+    "Chimbai Road": {
+      "highway": [
+        "residential"
+      ],
+      "oneway": [
+        "yes"
+      ],
+      "len_in_district_m": 61.5,
+      "ways": [
+        "31193497"
+      ]
+    }
+  },
+  "imagery_only_lane_candidates": [
+    {
+      "id": "S01",
+      "centre_en_m": [
+        211.3,
+        107.0
+      ],
+      "centre_lonlat": [
+        72.8280618,
+        19.0556552
+      ],
+      "engine_xz": [
+        -82.2,
+        -222.1
+      ],
+      "length_m": 35.0,
+      "apparent_width_m": 11.0
+    },
+    {
+      "id": "S02",
+      "centre_en_m": [
+        -14.1,
+        66.3
+      ],
+      "centre_lonlat": [
+        72.8259199,
+        19.0552893
+      ],
+      "engine_xz": [
+        -67.4,
+        6.4
+      ],
+      "length_m": 23.8,
+      "apparent_width_m": 5.0
+    },
+    {
+      "id": "S03",
+      "centre_en_m": [
+        45.9,
+        41.7
+      ],
+      "centre_lonlat": [
+        72.8264898,
+        19.0550689
+      ],
+      "engine_xz": [
+        -36.2,
+        -50.4
+      ],
+      "length_m": 24.6,
+      "apparent_width_m": 4.4
+    },
+    {
+      "id": "S04",
+      "centre_en_m": [
+        551.5,
+        -5.7
+      ],
+      "centre_lonlat": [
+        72.8312951,
+        19.0546427
+      ],
+      "engine_xz": [
+        68.6,
+        -547.3
+      ],
+      "length_m": 29.5,
+      "apparent_width_m": 4.6
+    },
+    {
+      "id": "S05",
+      "centre_en_m": [
+        70.1,
+        -194.5
+      ],
+      "centre_lonlat": [
+        72.8267194,
+        19.0529468
+      ],
+      "engine_xz": [
+        201.2,
+        -47.4
+      ],
+      "length_m": 25.0,
+      "apparent_width_m": 6.5
+    },
+    {
+      "id": "S06",
+      "centre_en_m": [
+        -53.2,
+        -254.6
+      ],
+      "centre_lonlat": [
+        72.8255482,
+        19.0524066
+      ],
+      "engine_xz": [
+        246.9,
+        81.9
+      ],
+      "length_m": 25.3,
+      "apparent_width_m": 2.5
+    }
+  ]
+}

@@ -1,0 +1,1214 @@
+{
+ "upto": 5,
+ "tag": "test_L5",
+ "applied": [
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "layers": [
+  {
+   "layer": 1,
+   "name": "ground surfaces",
+   "module": "L1_ground.py",
+   "seconds": 0.8,
+   "info": {
+    "swapped": {
+     "dirt": 5,
+     "concrete": 11,
+     "lawn": 5,
+     "maidan": 4,
+     "pitch": 4,
+     "synturf": 1,
+     "lane": 1,
+     "rough": 1,
+     "turf": 1,
+     "pavers": 3,
+     "kerb": 1,
+     "asphalt": 1
+    },
+    "sources": {
+     "asphalt.jpg": "Poly Haven/ambientCG CC0 (game prototype/world/textures)",
+     "asphalt_normal.png": "CC0, same set",
+     "rainwear_asphalt.jpg": "CC0, same set",
+     "rainwear_asphalt_normal.png": "CC0, same set",
+     "concrete.jpg": "CC0, same set",
+     "concrete_normal.png": "CC0, same set",
+     "hill_road_pavers.jpg": "CC0, same set",
+     "hill_road_pavers_normal.png": "CC0, same set"
+    },
+    "generated": [
+     "gen_L1_dirt.png",
+     "gen_L1_maidan.png",
+     "gen_L1_pitch.png",
+     "gen_L1_turf.png",
+     "gen_L1_lawn.png",
+     "gen_L1_rough.png",
+     "gen_L1_kerb.png",
+     "gen_L1_manhole.png",
+     "gen_L1_synturf.png"
+    ],
+    "decal_check": {
+     "over_carriageway_min_m": 0.03,
+     "over_carriageway_max_m": 0.03,
+     "samples": 10705,
+     "keepout_hits": 0,
+     "min_gap_to_footway_sidewalk_m": null,
+     "faces_within_2cm": 0,
+     "markings_clipped_off_footways": 0,
+     "min_gap_to_surface_below_m": 0.02,
+     "max_gap_to_surface_below_m": 0.05,
+     "samples_below_lt_2cm": 0
+    },
+    "st_peters_site": {
+     "hockey_lines": 110,
+     "bay_lines": 7,
+     "court_lines": 175,
+     "clipped": 8,
+     "synturf_faces": 85,
+     "graves": 56,
+     "json": {
+      "path": "layers/site_st_peters.json",
+      "graves": 56,
+      "slots": 20
+     },
+     "tris": {
+      "L1_cemetery_plots": 112,
+      "L1_basketball_court": 10
+     }
+    },
+    "materials_new": 15,
+    "kerb_faces": 2026,
+    "lane_faces": 3089,
+    "zebra_crossings": 26,
+    "zebra_stripes": 145,
+    "zebra_junctions": [
+     [
+      -1.0,
+      -423.0
+     ],
+     [
+      0.0,
+      -505.5
+     ],
+     [
+      220.0,
+      -119.0
+     ],
+     [
+      -10.5,
+      66.5
+     ],
+     [
+      0.0,
+      0.0
+     ],
+     [
+      -1.5,
+      -77.5
+     ],
+     [
+      9.5,
+      -182.5
+     ],
+     [
+      156.0,
+      -477.0
+     ],
+     [
+      66.5,
+      -76.5
+     ]
+    ],
+    "centre_dashes": 442,
+    "edge_line_pieces": 1082,
+    "patches": 150,
+    "trenches": 24,
+    "manholes": 80,
+    "tris": {
+     "L1_road_markings": 3974,
+     "L1_asphalt_patches": 348,
+     "L1_manhole_covers": 1120
+    }
+   },
+   "delta": {
+    "objects": 5,
+    "triangles": 5564,
+    "materials": 0,
+    "draw_call_proxy": 10,
+    "images": 17
+   }
+  },
+  {
+   "layer": 2,
+   "name": "facades and roofs",
+   "module": "L2_facades.py",
+   "seconds": 4.1,
+   "info": {
+    "buildings_painted": 449,
+    "flat_roofs": 415,
+    "gable_roofs": 34,
+    "windows": 27264,
+    "balconies": 7115,
+    "shop_units": 313,
+    "doors": 564,
+    "edges_skipped_shared": 89,
+    "kits_recoloured": 24,
+    "vaidya_iron_split": "rust fence, dark-iron gate frame (3-6 m), light-grey floodlight masts (> 6 m)",
+    "hall_gable_faces": 2,
+    "st_andrews_arch": true,
+    "jali_panels": 26,
+    "triangles_by_category": {
+     "window_glass": 55462,
+     "frames_and_balconies": 352664,
+     "sills_and_chajjas": 277672,
+     "grilles_and_railings": 313716,
+     "doors": 1436,
+     "wooden_shutters": 11328,
+     "rolling_shutters": 5008,
+     "shop_fascias": 626
+    },
+    "facade_objects": 232,
+    "facade_triangles": 1017912,
+    "tiles": 32,
+    "tile_m": 100.0,
+    "tile_tris_max": 82342,
+    "tile_tris_median": 32538,
+    "tile_tris_min": 5730,
+    "lod1_objects": 32,
+    "lod1_triangles": 56282,
+    "lod1_tile_tris_max": 5066,
+    "landmark_detail_triangles": 2778,
+    "new_materials": 32,
+    "entrances_by_kind": {
+     "building_door": 207,
+     "landmark_door": 10,
+     "shop_stair_door": 195,
+     "society_door": 154
+    },
+    "entrances_total": 566,
+    "entrances_second": 23,
+    "entrances_side": 94,
+    "entrances_kit_doorways": 2,
+    "entrances_fallback_longest_edge": 2,
+    "entrances_on_partly_shared_edge": 0,
+    "buildings_without_entrance": [
+     {
+      "way": 899160203,
+      "type": "T9",
+      "name": "Marry Grotto",
+      "reason": "open-air shrine (Marian grotto): no door by rule"
+     },
+     {
+      "way": 255362193,
+      "type": "T2",
+      "name": "",
+      "reason": "footprint lies inside way 255362022 (OSM overlap, hidden in its volume)"
+     },
+     {
+      "way": 255362205,
+      "type": "T3",
+      "name": "",
+      "reason": "footprint lies inside way 255362022 (OSM overlap, hidden in its volume)"
+     }
+    ],
+    "access_points_l2": 566,
+    "generated_textures": [
+     "gen_L2_fascia.png",
+     "gen_L2_lod1_atlas.png",
+     "gen_L2_plaster_soft.png",
+     "gen_L2_roof_concrete.png",
+     "gen_L2_shutter.png"
+    ]
+   },
+   "delta": {
+    "objects": 233,
+    "triangles": 1020474,
+    "materials": 6,
+    "draw_call_proxy": 236,
+    "images": 10
+   }
+  },
+  {
+   "layer": 2,
+   "name": "facades and roofs",
+   "module": "L2_gates.py",
+   "seconds": 1.4,
+   "info": {
+    "site_st_peters": {
+     "turf": "playground_gate at [41.8, -431.8] (site gate)",
+     "parking": "service_gate at [24.0, -410.5]",
+     "court": "unfenced slab inside St. Stanislaus High School, entered by its gate"
+    },
+    "gates_by_kind": {
+     "campus_gate": 2,
+     "cemetery_gate": 2,
+     "church_gate (kit)": 2,
+     "garden_gate": 2,
+     "playground_gate": 8,
+     "playground_gate (kit)": 1,
+     "school_gate": 4,
+     "service_gate": 7,
+     "society_gate": 2
+    },
+    "gates_total": 30,
+    "gates": [
+     {
+      "obj": "st_peters_frontage",
+      "kind": "church_gate",
+      "enclosure": "St. Peter's Church",
+      "role": "main",
+      "src": "kit",
+      "xz": [
+       12.2,
+       -410.3
+      ],
+      "heading": 95.5,
+      "road": "Hill Road",
+      "edge_m": 1.95
+     },
+     {
+      "obj": "st_andrews_gate_and_wall",
+      "kind": "church_gate",
+      "enclosure": "Saint Andrew's",
+      "role": "main",
+      "src": "kit",
+      "xz": [
+       -54.8,
+       88.8
+      ],
+      "heading": 6.1,
+      "road": "Chimbai Road",
+      "edge_m": 2.77
+     },
+     {
+      "obj": "vaidya_ground",
+      "kind": "playground_gate",
+      "enclosure": "General Arun Kumar Vaidya Playground",
+      "role": "main",
+      "src": "kit",
+      "xz": [
+       307.1,
+       -451.1
+      ],
+      "heading": 293.7,
+      "road": "General Arun Kumar Vaidya Marg",
+      "edge_m": 16.49
+     },
+     {
+      "obj": "L2_gate_school_gate_03",
+      "kind": "school_gate",
+      "enclosure": "St. Stanislaus High School",
+      "role": "main",
+      "src": "wall",
+      "xz": [
+       17.5,
+       -330.1
+      ],
+      "heading": 92.3,
+      "road": "Hill Road",
+      "edge_m": 0.44
+     },
+     {
+      "obj": "L2_gate_service_gate_04",
+      "kind": "service_gate",
+      "enclosure": "St. Stanislaus High School",
+      "role": "service",
+      "src": "wall",
+      "xz": [
+       139.0,
+       -353.9
+      ],
+      "heading": 251.8,
+      "road": "Waroda Road",
+      "edge_m": 0.36
+     },
+     {
+      "obj": "L2_gate_school_gate_05",
+      "kind": "school_gate",
+      "enclosure": "St Joseph's Convent (Girls School)",
+      "role": "main",
+      "src": "wall osm",
+      "xz": [
+       -162.7,
+       -426.6
+      ],
+      "heading": 180.7,
+      "road": "Manuel Gonsalves Road",
+      "edge_m": 1.19
+     },
+     {
+      "obj": "L2_gate_service_gate_06",
+      "kind": "service_gate",
+      "enclosure": "St Joseph's Convent (Girls School)",
+      "role": "service",
+      "src": "wall",
+      "xz": [
+       -13.0,
+       -442.0
+      ],
+      "heading": 278.6,
+      "road": "Hill Road",
+      "edge_m": 7.17
+     },
+     {
+      "obj": "L2_gate_school_gate_07",
+      "kind": "school_gate",
+      "enclosure": "St Andrew's School",
+      "role": "main",
+      "src": "wall",
+      "xz": [
+       -148.1,
+       -92.2
+      ],
+      "heading": 176.1,
+      "road": "St. Andrews Road",
+      "edge_m": 2.17
+     },
+     {
+      "obj": "L2_gate_campus_gate_08",
+      "kind": "campus_gate",
+      "enclosure": "Mehboob Studio",
+      "role": "main",
+      "src": "wall",
+      "xz": [
+       184.1,
+       119.4
+      ],
+      "heading": 89.7,
+      "road": "",
+      "edge_m": 0.67
+     },
+     {
+      "obj": "L2_gate_service_gate_09",
+      "kind": "service_gate",
+      "enclosure": "Mehboob Studio",
+      "role": "service",
+      "src": "wall",
+      "xz": [
+       271.2,
+       55.0
+      ],
+      "heading": 2.8,
+      "road": "St Roque Road",
+      "edge_m": 0.5
+     },
+     {
+      "obj": "L2_gate_service_gate_10",
+      "kind": "service_gate",
+      "enclosure": "General Arun Kumar Vaidya Playground",
+      "role": "service",
+      "src": "wall",
+      "xz": [
+       324.9,
+       -343.5
+      ],
+      "heading": 200.2,
+      "road": "",
+      "edge_m": 1.05
+     },
+     {
+      "obj": "L2_gate_campus_gate_11",
+      "kind": "campus_gate",
+      "enclosure": "Holy Family Hospital, Mumbai",
+      "role": "main",
+      "src": "wall osm",
+      "xz": [
+       -134.7,
+       -91.2
+      ],
+      "heading": 176.0,
+      "road": "St. Andrews Road",
+      "edge_m": 2.22
+     },
+     {
+      "obj": "L2_gate_service_gate_12",
+      "kind": "service_gate",
+      "enclosure": "Holy Family Hospital, Mumbai",
+      "role": "service",
+      "src": "wall",
+      "xz": [
+       -7.0,
+       -151.5
+      ],
+      "heading": 264.8,
+      "road": "",
+      "edge_m": 2.66
+     },
+     {
+      "obj": "L2_gate_school_gate_13",
+      "kind": "school_gate",
+      "enclosure": "Mumbai Educational Trust",
+      "role": "main",
+      "src": "wall",
+      "xz": [
+       333.4,
+       -233.6
+      ],
+      "heading": 192.9,
+      "road": "Chapel Road",
+      "edge_m": 13.57
+     },
+     {
+      "obj": "L2_gate_cemetery_gate_14",
+      "kind": "cemetery_gate",
+      "enclosure": "St. Andrew's Church Cemetery",
+      "role": "main",
+      "src": "wall",
+      "xz": [
+       -13.5,
+       82.0
+      ],
+      "heading": 270.2,
+      "road": "Hill Road",
+      "edge_m": 0.79
+     },
+     {
+      "obj": "L2_gate_service_gate_15",
+      "kind": "service_gate",
+      "enclosure": "St. Andrew's Church Cemetery",
+      "role": "service",
+      "src": "wall",
+      "xz": [
+       -55.4,
+       97.3
+      ],
+      "heading": 108.4,
+      "road": "Chimbai Road",
+      "edge_m": 5.81
+     },
+     {
+      "obj": "L2_gate_playground_gate_16",
+      "kind": "playground_gate",
+      "enclosure": "St Andrews' Turf Park",
+      "role": "main",
+      "src": "wall nested",
+      "xz": [
+       -152.3,
+       -112.1
+      ],
+      "heading": 175.3,
+      "road": "via St Andrew's School",
+      "edge_m": null
+     },
+     {
+      "obj": "L2_gate_playground_gate_17",
+      "kind": "playground_gate",
+      "enclosure": "Astro Turf",
+      "role": "main",
+      "src": "site",
+      "xz": [
+       41.8,
+       -431.8
+      ],
+      "heading": 166.9,
+      "road": "Hill Road",
+      "edge_m": 33.19
+     },
+     {
+      "obj": "L2_gate_playground_gate_18",
+      "kind": "playground_gate",
+      "enclosure": "Peace Heaven Playground",
+      "role": "main",
+      "src": "wall",
+      "xz": [
+       -176.5,
+       33.4
+      ],
+      "heading": 174.5,
+      "road": "St. Paul Road",
+      "edge_m": 42.37
+     },
+     {
+      "obj": "L2_gate_playground_gate_19",
+      "kind": "playground_gate",
+      "enclosure": "Back Ground",
+      "role": "main",
+      "src": "wall",
+      "xz": [
+       25.9,
+       -301.5
+      ],
+      "heading": 88.4,
+      "road": "Hill Road",
+      "edge_m": 7.16
+     },
+     {
+      "obj": "L2_gate_playground_gate_20",
+      "kind": "playground_gate",
+      "enclosure": "Front Ground",
+      "role": "main",
+      "src": "wall nested",
+      "xz": [
+       53.7,
+       -396.5
+      ],
+      "heading": 83.6,
+      "road": "via St. Stanislaus High School",
+      "edge_m": null
+     },
+     {
+      "obj": "L2_gate_society_gate_21",
+      "kind": "society_gate",
+      "enclosure": "construction 356414949",
+      "role": "main",
+      "src": "wall",
+      "xz": [
+       308.4,
+       -624.1
+      ],
+      "heading": 111.5,
+      "road": "",
+      "edge_m": 1.8
+     },
+     {
+      "obj": "L2_gate_playground_gate_22",
+      "kind": "playground_gate",
+      "enclosure": "pitch 39903050",
+      "role": "main",
+      "src": "wall nested",
+      "xz": [
+       329.2,
+       -374.4
+      ],
+      "heading": 21.9,
+      "road": "via General Arun Kumar Vaidya Playground",
+      "edge_m": null
+     },
+     {
+      "obj": "L2_gate_society_gate_23",
+      "kind": "society_gate",
+      "enclosure": "construction 1412316693",
+      "role": "main",
+      "src": "wall",
+      "xz": [
+       30.5,
+       116.1
+      ],
+      "heading": 348.0,
+      "road": "",
+      "edge_m": 4.15
+     },
+     {
+      "obj": "L2_gate_playground_gate_24",
+      "kind": "playground_gate",
+      "enclosure": "recreation_ground 553215524",
+      "role": "main",
+      "src": "wall",
+      "xz": [
+       105.3,
+       -491.0
+      ],
+      "heading": 166.8,
+      "road": "St Peter's Road",
+      "edge_m": 6.91
+     },
+     {
+      "obj": "L2_gate_playground_gate_25",
+      "kind": "playground_gate",
+      "enclosure": "pitch 553178707",
+      "role": "main",
+      "src": "wall",
+      "xz": [
+       25.8,
+       -262.8
+      ],
+      "heading": 66.3,
+      "road": "Hill Road",
+      "edge_m": 4.81
+     },
+     {
+      "obj": "L2_gate_cemetery_gate_26",
+      "kind": "cemetery_gate",
+      "enclosure": "St. Peter's Cemetery",
+      "role": "main",
+      "src": "wall nested",
+      "xz": [
+       21.8,
+       -390.6
+      ],
+      "heading": 178.2,
+      "road": "via St. Stanislaus High School",
+      "edge_m": null
+     },
+     {
+      "obj": "L2_gate_service_gate_27",
+      "kind": "service_gate",
+      "enclosure": "pitch 511074894",
+      "role": "main",
+      "src": "wall nested",
+      "xz": [
+       24.0,
+       -410.5
+      ],
+      "heading": 179.3,
+      "road": "via St. Stanislaus High School",
+      "edge_m": null
+     },
+     {
+      "obj": "L2_gate_garden_gate_28",
+      "kind": "garden_gate",
+      "enclosure": "St. Joseph's Chapel",
+      "role": "main",
+      "src": "free-standing",
+      "xz": [
+       150.3,
+       -627.6
+      ],
+      "heading": 79.5,
+      "road": "Bazar Road",
+      "edge_m": 0.32
+     },
+     {
+      "obj": "L2_gate_garden_gate_29",
+      "kind": "garden_gate",
+      "enclosure": "General Arun Kumar Vaidya Garden",
+      "role": "main",
+      "src": "free-standing",
+      "xz": [
+       287.5,
+       -504.7
+      ],
+      "heading": 290.2,
+      "road": "General Arun Kumar Vaidya Marg",
+      "edge_m": 0.47
+     }
+    ],
+    "enclosures": 22,
+    "enclosures_without_gate": [],
+    "service_gate_skipped": {
+     "Mumbai Educational Trust": "no second road-facing side: {\"far\": 490, \"bend\": 22, \"not facing road\": 36}",
+     "St Andrew's School": "no second road-facing side: {\"far\": 1223, \"bend\": 127, \"apron building\": 9, \"opening blocked\": 11}"
+    },
+    "public_opens": 26,
+    "public_opens_without_entrance": [],
+    "public_opens_via_door": [
+     "place_of_worship 1225441925",
+     "place_of_worship 1421889446",
+     "St. Joseph's Convent International School"
+    ],
+    "public_opens_via_host_gate": {
+     "Marry Grotto": "St Joseph's Convent (Girls School)"
+    },
+    "public_opens_with_gate": 22,
+    "road_edge_m": {
+     "min": 0.32,
+     "median": 2.22,
+     "max": 42.37
+    },
+    "openings_narrower_than_leaves": 0,
+    "wall_overlapping_opening": 0,
+    "blocked_aprons": [
+     {
+      "gate": "st_andrews_gate_and_wall",
+      "by": "tree",
+      "kit": true
+     }
+    ],
+    "walls_superseded": 1,
+    "wall_runs": 35,
+    "wall_pieces_rebuilt": 202,
+    "wall_segments_source": 185,
+    "openings_cut": 25,
+    "osm_gate_nodes_used": 2,
+    "relaxed_road_limit": [
+     "L2_gate_school_gate_13",
+     "L2_gate_playground_gate_18"
+    ],
+    "unit_meshes": [
+     "L2_gate_mesh_campus_gate_h30",
+     "L2_gate_mesh_cemetery_gate_h25",
+     "L2_gate_mesh_garden_gate_h24",
+     "L2_gate_mesh_playground_gate_h24",
+     "L2_gate_mesh_playground_gate_h32",
+     "L2_gate_mesh_school_gate_h30",
+     "L2_gate_mesh_service_gate_h24",
+     "L2_gate_mesh_service_gate_h32",
+     "L2_gate_mesh_society_gate_h24"
+    ],
+    "new_materials": [
+     "mat_L2g_iron_rust",
+     "mat_L2g_iron_green",
+     "mat_L2g_board_blank"
+    ],
+    "triangles_L2_gates": 13188,
+    "access_points_total": 596
+   },
+   "delta": {
+    "objects": 27,
+    "triangles": 11052,
+    "materials": 3,
+    "draw_call_proxy": 89,
+    "images": 0
+   }
+  },
+  {
+   "layer": 3,
+   "name": "props and vegetation",
+   "module": "L3_props.py",
+   "seconds": 2.1,
+   "info": {
+    "trees": {
+     "greybox_plants_superseded": 518,
+     "greybox_objects_superseded": 1033,
+     "placed": 518,
+     "by_kind": {
+      "palm": 9,
+      "araucaria": 1,
+      "bush": 3,
+      "raintree": 147,
+      "banyan": 58,
+      "peepal": 75,
+      "gulmohar": 50,
+      "badam": 64,
+      "mango": 111
+     }
+    },
+    "lamps": {
+     "greybox_superseded": 243,
+     "placed": 243,
+     "by_kind": {
+      "pole": 210,
+      "bracket": 33
+     }
+    },
+    "tank_buildings": 159,
+    "signal_junctions": [
+     {
+      "junction": "St Peter's Road",
+      "xz": [
+       0.0,
+       -505.5
+      ],
+      "poles": 1
+     },
+     {
+      "junction": "Waroda Road",
+      "xz": [
+       0.0,
+       0.0
+      ],
+      "poles": 1
+     }
+    ],
+    "lane": {
+     "pots": 28,
+     "drums": 11,
+     "clotheslines": 9,
+     "garlands": 11,
+     "door_sites": 278,
+     "prop_tries": {
+      "in_building": 11,
+      "road": 122,
+      "crowded": 16,
+      "obstacle": 86,
+      "walk_strip": 22,
+      "placed": 39,
+      "access": 10,
+      "walk_obstacle": 1
+     }
+    },
+    "st_peters_site": {
+     "goals": 2,
+     "fence_pieces": 5,
+     "fence_length_m": 259.2,
+     "fence_gaps": [
+      "json",
+      "playground_gate"
+     ],
+     "floodlights": 1,
+     "floodlights_skipped": [
+      0,
+      1,
+      2,
+      4,
+      5
+     ],
+     "hoops": 2,
+     "graves": 50,
+     "west_trees": 7,
+     "parking_fence": "kept: L2_gate_walls already opens parking #26 with a 3.7 m service gate; no L3 supersede"
+    },
+    "access": {
+     "points": 596,
+     "rejected_near_access": 22,
+     "trees_near_access_kept": 16
+    },
+    "props": {
+     "water_tank": 286,
+     "tarp": 20,
+     "traffic_signal": 2,
+     "bin": 28,
+     "feeder_pillar": 18,
+     "bench": 13,
+     "bollard": 8,
+     "garland": 11,
+     "lane_pots": 28,
+     "lane_drums": 11,
+     "clothesline": 9
+    },
+    "materials_L3": [
+     "mat_L3_bark",
+     "mat_L3_bin_green",
+     "mat_L3_blue_poly",
+     "mat_L3_bougainvillea",
+     "mat_L3_chainlink",
+     "mat_L3_concrete",
+     "mat_L3_feeder",
+     "mat_L3_frond",
+     "mat_L3_lamp_housing",
+     "mat_L3_lamp_lens",
+     "mat_L3_lamp_metal",
+     "mat_L3_lane",
+     "mat_L3_leaf_dark",
+     "mat_L3_leaf_gulmohar",
+     "mat_L3_leaf_light",
+     "mat_L3_palm_trunk",
+     "mat_L3_signal_green",
+     "mat_L3_signal_red",
+     "mat_L3_tank",
+     "mat_L3_white_paint"
+    ],
+    "generated_textures": [
+     "gen_L3_bark.png",
+     "gen_L3_leaf_dark.png",
+     "gen_L3_leaf_light.png",
+     "gen_L3_leaf_gulmohar.png",
+     "gen_L3_bougainvillea.png",
+     "gen_L3_frond.png",
+     "gen_L3_lane.png"
+    ]
+   },
+   "delta": {
+    "objects": -60,
+    "triangles": 659517,
+    "materials": 17,
+    "draw_call_proxy": 1065,
+    "images": 7
+   }
+  },
+  {
+   "layer": 4,
+   "name": "life (population placeholders)",
+   "module": "L4_life.py",
+   "seconds": 1.7,
+   "info": {
+    "counts": {
+     "bus": 1,
+     "rickshaw": 36,
+     "vendor": 6,
+     "pedestrian": 211,
+     "parked_car": 103,
+     "scooter": 47,
+     "cricketer": 18,
+     "hockey_player": 6,
+     "basketball_player": 3
+    },
+    "vehicles": 190,
+    "people": 241,
+    "shapes": 10,
+    "mesh_variants": 38,
+    "materials": [
+     "mat_L4_palette",
+     "mat_L4_palette_gloss"
+    ],
+    "self_check": {
+     "overlap_building": 0,
+     "overlap_each_other": 0,
+     "near_tree_or_lamp": 0,
+     "off_surface_vehicles": 0,
+     "overlap_l3_props": 0,
+     "in_l3_furniture_aabb": 0,
+     "l3_furniture_objects": 67,
+     "access_points_seen": 596,
+     "in_access_clearance": 0,
+     "auto_size_m": [
+      2.65,
+      1.8
+     ],
+     "auto_min_centre_spacing_m": 3.49,
+     "autos_at_st_peters_stand": 3
+    },
+    "rejections": {
+     "tree_or_lamp": 8,
+     "wall": 11,
+     "placed": 33,
+     "st_peters_stand_cap": 4,
+     "access_vehicle": 78,
+     "l3_prop": 22,
+     "building": 18,
+     "surface": 97,
+     "access_people": 33,
+     "kit": 1
+    },
+    "l3_obstacles": 901,
+    "rejected_by_l3_props": 22,
+    "rejected_by_access": {
+     "vehicles_3m": 78,
+     "people_0.5m": 33
+    },
+    "groups": {
+     "hill_road_stand": 3,
+     "lane_bikes": 30,
+     "ranwar_lane": 16,
+     "vaidya_garden_edge": 3,
+     "st_peters_hockey": 6,
+     "st_peters_parking": 3,
+     "st_peters_basketball": 3
+    },
+    "st_peters_site_json": true,
+    "ranwar_core_lane_width_m": 4.0,
+    "in_view_45m": {
+     "ranwar_core": {
+      "pedestrian": 8,
+      "scooter": 1
+     },
+     "sv01_st_peters": {
+      "parked_car": 1,
+      "pedestrian": 2
+     },
+     "sv06_vaidya_garden_edge": {
+      "pedestrian": 2
+     }
+    },
+    "heading_convention": "game yaw about +Y, 0 = facing -Z, 90 = facing -X (Godot)"
+   },
+   "delta": {
+    "objects": 431,
+    "triangles": 101376,
+    "materials": 2,
+    "draw_call_proxy": 431,
+    "images": 1
+   }
+  },
+  {
+   "layer": 5,
+   "name": "lighting and atmosphere",
+   "module": "L5_light.py",
+   "seconds": 1.1,
+   "info": {
+    "preset": "day",
+    "date": "2026-02-01",
+    "time_ist": "16:30",
+    "lat": 19.05,
+    "lon": 72.83,
+    "sun_azimuth_deg": 239.25,
+    "sun_elevation_deg": 25.26,
+    "sun_dir_blender": [
+     0.3738,
+     -0.8236,
+     0.4267
+    ],
+    "north_blender": [
+     -0.9939,
+     0.1104,
+     0.0
+    ],
+    "sun_object": "sun",
+    "sun_energy": 4.225,
+    "sun_color_linear": [
+     1.0,
+     0.785,
+     0.512
+    ],
+    "sun_angle_deg": 0.53,
+    "sky_type": "MULTIPLE_SCATTERING",
+    "sky_aerosol": 5.0,
+    "sky_strength": 0.04,
+    "sky_rotation_deg": 155.59,
+    "sky_irradiance_h": [
+     0.508,
+     0.652,
+     0.903
+    ],
+    "sun_irradiance_h": 1.803,
+    "view": "AgX",
+    "look": "AgX - Base Contrast",
+    "exposure_ev": 0.5,
+    "white_balance_K": 5800.0,
+    "horizon_band": 0.0,
+    "haze": "compositor mist-pass exponential fog",
+    "haze_sigma_per_m": 0.00025,
+    "haze_scale_height_m": 250.0,
+    "haze_factor_overview_430m": 0.477,
+    "haze_color_linear": [
+     0.5498,
+     0.5364,
+     0.4821
+    ],
+    "cycles": {
+     "samples": 64,
+     "adaptive_threshold": 0.019999999552965164,
+     "adaptive_min_samples": 16,
+     "use_light_tree": true,
+     "max_bounces": 6,
+     "diffuse_bounces": 3,
+     "glossy_bounces": 2,
+     "sample_clamp_direct": 0.0,
+     "sample_clamp_indirect": 6.0
+    },
+    "lamp_emit_materials": [
+     "mat_L3_lamp_lens"
+    ],
+    "lamp_emitters": 244,
+    "lamp_emission": 0.05,
+    "pool_lights": 0,
+    "pool_source": "day",
+    "pool_color_K": null,
+    "pool_power_W": 0.0,
+    "bloom_threshold_linear": 0.0,
+    "game_port": {
+     "sun_az_from_north_deg": 239.2,
+     "sun_el_deg": 25.3,
+     "sun_lux_ratio_sun_to_sky": 2.82,
+     "fog_exp_density_per_m": 0.00025,
+     "fog_height_scale_m": 250.0
+    }
+   },
+   "delta": {
+    "objects": 0,
+    "triangles": 0,
+    "materials": 0,
+    "draw_call_proxy": 0,
+    "images": 0
+   }
+  }
+ ],
+ "base": {
+  "objects": 1800,
+  "instanced_objects": 1275,
+  "unique_meshes": 533,
+  "triangles": 126095,
+  "materials": 44,
+  "draw_call_proxy": 2249,
+  "images": 0,
+  "texture_mem_mb_rgba8_mips": 0.0,
+  "by_collection": {
+   "Buildings": {
+    "objects": 443,
+    "triangles": 11374
+   },
+   "Grass": {
+    "objects": 5,
+    "triangles": 21207
+   },
+   "Ground": {
+    "objects": 27,
+    "triangles": 2708
+   },
+   "Kits": {
+    "objects": 28,
+    "triangles": 11784
+   },
+   "Landmarks": {
+    "objects": 18,
+    "triangles": 728
+   },
+   "StreetLights": {
+    "objects": 243,
+    "triangles": 12372
+   },
+   "Streets": {
+    "objects": 3,
+    "triangles": 10610
+   },
+   "Trees": {
+    "objects": 1033,
+    "triangles": 55312
+   }
+  }
+ },
+ "access_points": 596,
+ "final": {
+  "objects": 2436,
+  "instanced_objects": 1656,
+  "unique_meshes": 881,
+  "triangles": 1924078,
+  "materials": 72,
+  "draw_call_proxy": 4080,
+  "images": 35,
+  "texture_mem_mb_rgba8_mips": 74.0,
+  "by_collection": {
+   "Buildings": {
+    "objects": 443,
+    "triangles": 11374
+   },
+   "Grass": {
+    "objects": 5,
+    "triangles": 21207
+   },
+   "Ground": {
+    "objects": 26,
+    "triangles": 572
+   },
+   "Kits": {
+    "objects": 27,
+    "triangles": 11568
+   },
+   "L1_Markings": {
+    "objects": 1,
+    "triangles": 3974
+   },
+   "L1_RoadDetail": {
+    "objects": 2,
+    "triangles": 1468
+   },
+   "L1_Site": {
+    "objects": 2,
+    "triangles": 122
+   },
+   "L2_Facades": {
+    "objects": 232,
+    "triangles": 1017912
+   },
+   "L2_Gates": {
+    "objects": 28,
+    "triangles": 13188
+   },
+   "L2_Landmarks": {
+    "objects": 2,
+    "triangles": 2778
+   },
+   "L3_Props": {
+    "objects": 434,
+    "triangles": 123768
+   },
+   "L3_StPetersSite": {
+    "objects": 21,
+    "triangles": 11862
+   },
+   "L3_StreetLights": {
+    "objects": 243,
+    "triangles": 37668
+   },
+   "L3_Trees": {
+    "objects": 518,
+    "triangles": 553903
+   },
+   "L4_People": {
+    "objects": 241,
+    "triangles": 65052
+   },
+   "L4_Vehicles": {
+    "objects": 190,
+    "triangles": 36324
+   },
+   "Landmarks": {
+    "objects": 18,
+    "triangles": 728
+   },
+   "Streets": {
+    "objects": 3,
+    "triangles": 10610
+   }
+  }
+ },
+ "renders": {
+  "oblique_overview": 11.9,
+  "st_peters_hill_road": 7.4
+ },
+ "total_s": 31.4,
+ "host": "cisco-virtual-machine"
+}

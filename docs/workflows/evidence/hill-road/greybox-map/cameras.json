@@ -1,0 +1,33 @@
+{
+ "top_down": {
+  "theta_rad": 1.460139108912117,
+  "u0": -176.05333042144775,
+  "u1": 701.8398971557617,
+  "v0": -357.3929475545883,
+  "v1": 230.80748748779297,
+  "mpp": 0.25004079395534307,
+  "res": [
+   3511,
+   2352
+  ],
+  "note": "pixel = ((p.right - u0)/mpp, (v1 - p.up)/mpp), with p = Blender (x, -z); right=(cos t, sin t), up=(-sin t, cos t)"
+ },
+ "parapets": 399,
+ "overrides": {
+  "replaced_buildings": 1,
+  "dropped_extras": 2,
+  "cleared_walls": 7,
+  "cleared_trees": 5,
+  "kit_objects": 28,
+  "kit_flora": 9,
+  "sv_cameras": [
+   "sv01_st_peters",
+   "sv02_st_andrews_gate",
+   "sv04_st_pauls_rd_south",
+   "sv05_vaidya_ground",
+   "sv06_vaidya_garden_edge",
+   "sv07_vaidya_fence_gate"
+  ],
+  "grass_objects": 5
+ }
+}

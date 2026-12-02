@@ -1,0 +1,43 @@
+{
+ "glb": "C:\\Suresh\\Software\\Aamchi-Mumbai-Game\\docs\\workflows\\evidence\\hill-road\\greybox-map\\layers\\out\\ranwar-L5.glb",
+ "tag": "L5",
+ "dest": "/Game/Ranwar/L5",
+ "engine": "5.8.4-58902052+++UE5+Release-5.8",
+ "import_scene_returned": true,
+ "mode": "scene",
+ "import_s": 171.1,
+ "assets_by_class": {
+  "StaticMesh": 913,
+  "World": 1,
+  "MaterialInstanceConstant": 72,
+  "Texture2D": 73,
+  "InterchangeSceneImportAsset": 1
+ },
+ "static_meshes": 913,
+ "mesh_triangles_unique": 375271,
+ "materials_bound": 72,
+ "nanite_enabled_meshes": 913,
+ "mesh_triangles_note": "Nanite fallback-mesh triangles; source triangles are in the Blender stats JSON",
+ "material_instances_with_textures": 50,
+ "actors_total": 2474,
+ "static_mesh_actors": 2473,
+ "bounds_cm": {
+  "min": [
+   -26709,
+   -68116,
+   -6
+  ],
+  "max": [
+   38369,
+   23523,
+   6100
+  ]
+ },
+ "extent_m": [
+  650.8,
+  916.4,
+  61.1
+ ],
+ "level": "/Game/Ranwar/L5/Map_L5",
+ "total_s": 211.5
+}
