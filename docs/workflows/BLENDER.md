@@ -1,83 +1,10 @@
-# Blender modeling workflow
+# Blender authoring and exchange
 
-Use this workflow to author editable models, adapt existing meshes and rigs, run procedural studies or deliver an engine exchange. Start with the [asset design workflow](ASSET_DESIGN.md) for local references, rights and what the asset needs to do in play. Keep interactive modeling, isolated previews and the first engine check together so errors in scale, contact or import surface before many variants are made.
+Set unit scale, usable origin, forward axis, and material slot order before export. Keep reference objects, unfinished meshes, lighting, and cameras outside the named export collection. Make changes in the editable source or generator and record the Blender version.
 
-For a production asset with a portable review package, start with [asset creation and independent review](ASSET_CREATION.md). Use the linked character, environment or material guide for the part you are building.
+- For static modular sets, check snap dimensions, exposed caps, winding, overlap and UVs across a repeated seam. Keep the collision representation explicit.
+- For articulated assets, verify parent basis, handle or hinge pivot, transforms, bind pose, moving bounds, and contacts at their endpoints.
+- For skinned clips, record the skeleton, Action and slot, sampled frame range, loop setting, and bake options.
+- For textures, record UV channels, texel density, maps, color spaces, and tangent convention. Archive the source maps used for each bake.
 
-## Start with one asset and one representative test
-
-1. Identify the stable asset ID, intended revision, asset family and runtime use. Find the source that currently owns the mesh, rig or generator. Open the current in-game asset and inspect the interface it already exposes to the controller, placement code, animation system, collision or saves. Preserve IDs, part names, pivots, bone paths, material slots and clip names with existing consumers. If one must change, include those consumers in the scope.
-2. Read the reference packet and dimensions. State which views and measurements are observed, map-derived, published or estimated. Define the required states at the start, middle and end of an interaction. The hard test for a curbside shop could be approaching, crossing the threshold and leaving. For a rickshaw it could be boarding, turning with the driver visible through the open side and using a safe exit. For a garment it could be the highest-strain running or seated pose.
-3. Choose the authoring route. Reuse an existing model, chassis, rig, material or generator when its contract fits. Choose a manual `.blend` for sculpting, garment topology and skin weights. Use the procedural runner for supported repeatable studies. Run one small mesh or variant and inspect it in a small engine scene before applying it to a district or whole cast.
-4. Choose the outputs before working. Keep the original `.blend` and required texture inputs or a deterministic generator with its brief and declared input files. Keep exchange assets and review captures identifiable by the same asset revision. Preserve manual refinements outside `assets/generated/<asset-id>/`, which the generator and collection command can replace. The engine import and runtime setup have their own ownership. [Sources and exchange formats](../BUILD_WORKFLOW.md#godot-first-iteration-and-unreal-acceptance) · [Production acceptance](../ASSET_PRODUCTION_PLAN.md#acceptance-sequence-and-evidence)
-
-## Set up the source scene
-
-| Area | What to establish and check |
-| --- | --- |
-| Units and orientation | Use metres and record forward/up axes. Measure against a known reference in the scene, such as a wheelbase or doorway width. Confirm the engine-side basis and bounds after import. The prototype vehicle uses local −Z forward and its right-hand driver is on local +X. [Vehicle conventions](../../prototype/vehicle/README.md) |
-| Origin and hierarchy | Put modular building and street prop origins where they snap at ground or bay level. Align wheels to their axle centers, steering links to their intended parent and hinges to the real opening edge. Keep seat, hand, foot, door, handlebar and other attachment points accessible to the integration code where relevant. Export each independently moving part with a stable name and record its local pivot, facing axis and usable travel. |
-| Modeling and topology | Block out silhouette and actual openings first. Measure door, stair, gallery and seat clearances with the corresponding gameplay capsule or rider pose. Inspect evaluated geometry after modifiers, UV seams, shading normals and thin surfaces. Review intentional joins for coverage and unintended intersections for visible clipping. |
-| Materials | Use stable descriptive slots and reuse existing surface textures where appropriate. Check albedo as color and roughness, metallic, masks and normal maps as data. Check UV density and real-world pattern size, texture packing and the engine's normal convention. Use plain lighting for geometry checks and intended street lighting for look checks. |
-| Collision and LOD | Keep render geometry distinct from authored collision when the runtime benefits from a proxy. Walk an opening, climb a stair and sweep a doorway before simplifying collision. Check repeated objects and distant facades at actual camera sizes to decide what should become a shared surface, lower-detail mesh or material detail. Record the resulting counts. |
-| Rig and animation | Fit the project's existing skeleton when possible. Confirm scale, rest pose, bind pose, normalized weights, joint rotations and root motion intent before export. Use a clear distinction between runtime clips and authoring actions. Preview clips with the same footwear, contacts and direct controller movement they will use in game. [Existing capture sources and converters](../../prototype/character/motion/README.md) |
-| Source dependencies | Resolve textures and referenced files from the saved source location or package them as permitted. Record the Blender version, relevant exporter settings, generated inputs and source revision. Keep review cameras, lamps and the studio ground out of the runtime mesh export. |
-
-## Prove the interaction before adding detail
-
-1. Inspect the silhouette in front, side, rear and three-quarter views at consistent scale. Keep one useful shot sheet of the comparable angles and add close-ups where a specific defect needs them. Check bounds, pivot registration, standing or tire contact and basic material separation against the reference.
-2. Test the asset next to the thing it must fit. Fit a character to the actual vehicle cabin or scooter rig, a shop shutter to its intended bay or a staircase to the player and adjoining floor levels. Measure an actual posed foot sole or hand and its mating surface. An origin on the ground or seat gives only the initial placement.
-3. Watch the complete proof clip or play the interaction from its real camera angle. Include approach or entry, intermediate states, action and exit. Use the same route, view, light and preset when judging an art revision. Change one suspect factor at a time, such as geometry, material, imported transform or light. Preserve a paired before/after capture if useful to isolate the cause.
-4. Check the silhouette and responsiveness at useful gameplay size, then inspect the defect closely. Add a populated-route check for frequently repeated assets. Record the engine, scene, lighting or time of day, revision, measured cost, exact defect and reproduction step. This adapts MotionGraphics' isolated reusable-model preview, paired contact sheet and representative motion checks to interactive assets. [Studio 3D modeling and snapshots](../../../MotionGraphics/.github/skills/studio-3d-explainer/SKILL.md#workflow) · [Proofs and assembly measurements](../../../MotionGraphics/.github/skills/video-launcher/references/production-quality.md#measure-assets-contact-and-assemblies)
-
-### Practical checks by asset family
-
-| Asset | Representative proof | Typical corrections |
-| --- | --- | --- |
-| Character or clothing | Sample walk, run, turn, a stance change and relevant seated or handoff poses. Inspect weighted shoe soles across a stride. Check shoulder, hip, knee and pallu edges during flexion. Run the existing focused checks where they cover the change. [Foot contact check](../../prototype/tests/run_foot_contact_smoke.gd) · [Character creator check](../../prototype/tests/avatar_creator_smoke.gd) | Restore rig scale or rest pose, fix weights or bind alignment, compare clip rate against controller travel and recheck deformation. |
-| Car, rickshaw, motorcycle or scooter | Run approach, entry or mount, steering and exit. Inspect the real chase camera plus a cabin or side view. Check occupant scale and seat contact, hand reach, wheel rotation and suspension/curb clearance where used. Use door or front fork sweep to check parts that can interfere midway through travel. [Vehicle implementation](../../prototype/vehicle/README.md) | Separate wheels or steering-linked parts, fix pivot axes and rider mount positions, adjust collision or an exit anchor, then replay the same route. |
-| Building, street section or landmark | Inspect joints along a frontage at ground level and from the approach by vehicle. Traverse doors, step edges and galleries with the collision debug view available. Inspect a distant view so the layout remains recognizable. [Ranwar frontage and chawl review](../RANWAR_REFERENCE_CHECKLIST.md) | Correct module origin, elevation or placement. Check a paired collider for sealed openings and reduce unnecessary geometry after checking distance and repetition. |
-
-## Export, reimport and register the revision
-
-1. Export only the intended model objects, their required materials and skeleton or clips. Use self-contained glTF 2.0 `.glb` for portable static or skinned assets. Follow the selected engine's importer for runtime settings. For existing Ranwar street sections, the Godot exporter produces a scene JSON and the Blender exchange builds FBX sections, collision, PNG textures and a level manifest. Keep the exchange in the documented ignored output area. [Cross-engine handoff](../BUILD_WORKFLOW.md#godot-first-iteration-and-unreal-acceptance) · [Ranwar exchange commands and importer](../../unreal/ContentSource/RANWAR_STREET.md#build-the-exchange)
-2. Reimport into a blank scene or an isolated engine test. Compare dimensions, orientation, gravity/contact planes, part hierarchy, materials, referenced textures, bone paths, clip names and key movement states against the source. Inspect the cabin, stair or doorway with its paired object. Check the front and side anchors for labels supplied by an engine instance on a blank mesh. If scale drifts, fix the source or export/import unit settings and repeat the registration before editing runtime offsets.
-3. Record the source revision or exact generator/spec paths, relevant authoring and importer versions, settings and source/exchange hashes. Use the same named review images and route for the current exchange. Where export bytes vary across otherwise equivalent runs because of tool metadata, compare tech report values, dimensions, structure and visual results as applicable.
-4. Import into the current Godot playtest for fast iteration and verify the Unreal asset in the runtime when it is affected. Engine materials, physics assets, collision, retargeting, LOD, texture compression and lighting can differ. Demonstrate the same asset contract in each test instead of assuming one import proves both. [Playtest and acceptance](PLAYTEST.md) · [Unreal workflow](UNREAL.md)
-
-## Run a local procedural smoke check
-
-The current procedural tools use Blender **5.3.0**. From the game repository root, point `$blender` at the installed binary. The following spec writes to `assets/generated/smoke-chawl-bay/`. Confirm the destination before running any existing asset ID. [Smoke specification](../../jobs/specs/smoke-chawl-bay.json) · [Generator steps](../MODELING_PIPELINE.md#one-model-attempt-step-by-step)
-
-```powershell
-$blender = 'C:/Program Files/Blender Foundation/Blender 5.3/blender.exe'
-& $blender --factory-startup --disable-autoexec -b -t 8 --python-exit-code 1 `
-    --python tools/build_queued_model.py -- --spec jobs/specs/smoke-chawl-bay.json
-if ($LASTEXITCODE -ne 0) { throw 'Chawl model smoke failed.' }
-```
-
-Inspect `model.blend`, `model.glb`, `preview.png`, `front.png`, `rear.png`, `side.png` and `report.json` from the same attempt. The report records actual triangle/object counts, materials, bounds in metres and hashes. The historical smoke report shows **300 triangles across 25 mesh objects** and approximately **3.0 × 6.4 × 2.8 m**. Those values describe that particular study. Use its dimensions and preview images as a check of the export path and start any usable chawl module from its own architectural brief. [Preflight report](../../reports/preflight/chawl-bay-report.json) · [Chawl model research](../CHAWL_MODEL_RESEARCH.md)
-
-## Run overnight modeling through the game queue
-
-The dedicated game queue runs supported saved Blender scripts on epyc24 in the user-approved **22:00 to 08:00 Asia/Kolkata** window. Its supervisor can run after the chat ends and uses the shared heavy-work lock. Use the game queue's own status, collection and recovery commands. MotionGraphics provides the model of detached work, bounded polling and evidence on reconnect. [Game queue runbook](../OVERNIGHT_MODELING.md) · [MotionGraphics detached jobs](../../../MotionGraphics/.github/skills/remote-render/SKILL.md#agents-copilot-codex)
-
-1. Read the [latest handoff](../OVERNIGHT_HANDOFF.md). From the game checkout, use `python tools/remote_night.py status` to read live state and `python tools/remote_night.py collect` to fetch available outputs. Record when the status was observed. Check the last attempt log before deciding to change or retry a job.
-2. Scope a change to the appropriate brief under `jobs/specs/` and the [queue entry](../../jobs/night-queue.json) if needed. The scheduler uses the job definition, generator and explicitly declared inputs to determine what changed. Include modules and files the job actually reads so affected jobs rerun. Keep payloads within the project and credentials in existing key authentication.
-3. Validate with `python tools/night_queue.py --root . --validate`. For tooling changes, run `python -m unittest discover -s tools/tests -v`. Use the runbook's stop, verify, deploy and resume sequence when changing live project files. Record the reviewed source revision and expected output IDs. [Reviewed source update](../OVERNIGHT_MODELING.md#reviewed-source-update)
-4. After collection, compare each job's completed state and accepted SHA-256 values with the report and local files. Inspect all views. A report with `status: ok` establishes technical export of a static study. Record visual or cultural review, rig or collision integration and performance as separate outcomes. [Queue checkpoints and output evidence](../OVERNIGHT_MODELING.md#outputs-and-acceptance)
-
-| If the queue or export looks wrong | Next step |
-| --- | --- |
-| The chat or VPN ends during execution | Reconnect and inspect current status and the last attempt log. An interrupted connection can leave the remote job running. |
-| The status reports `outside_window`, `shared_worker_busy` or `waiting_for_prior_worker` | Let the scheduler follow the allowed window, shared lock or prior worker deadline. Keep the job ID and input snapshot available for the next status check. |
-| An attempt fails or reaches `exhausted` | Read its log and technical report if available. Correct the smallest relevant declared input or generator issue, validate locally and follow the reviewed update procedure. Preserve checkpoints and attempt evidence. |
-| Outputs exist without an accepted completed checkpoint | Isolate them as partial or stale and compare report and checkpoint hashes. Wait for a complete accepted attempt before using its files. |
-| The node reboots | Inspect status after reconnecting and start or resume through the game helper when needed. The supervisor has no automatic boot service. |
-| A completed asset still clips, deforms badly or reads wrong | Keep the export receipt. Fix the asset source and test that individual defect in the editor and real gameplay proof. [Runbook recovery](../OVERNIGHT_MODELING.md#recovery-and-troubleshooting) |
-
-## Handoff
-
-Use the owning record for the asset. Include the asset ID and revision, intended states, evidence and source assumptions, editable source and dependencies, Blender/export settings, bounds, triangle and surface counts, collision or skeleton notes, exchange files and hashes. Add the exact engine scene and camera route, screenshots or clips reviewed, timings for populated scenes where relevant and what remains unresolved. For overnight jobs add the job ID, observed state, checkpoint evidence and next action in the [overnight handoff](../OVERNIGHT_HANDOFF.md). Use the [asset production plan](../ASSET_PRODUCTION_PLAN.md#acceptance-sequence-and-evidence) to report progress at the stage actually demonstrated and the [third-party ledger](../THIRD_PARTY.md) for adopted inputs.
-
-[MotionGraphics' one-home rule](../../../MotionGraphics/.github/copilot-instructions.md#one-home-per-thing) informs the separation between editable source, generated exchange, runtime imports and proof records. The [reference-remake method](../../../MotionGraphics/.github/skills/video-launcher/references/reference-remake.md#review-motion-before-the-native-render) informs the continuous-motion checks and use of matched reference views.
+Export a candidate to its own directory. Re-import it into a clean scene and verify bounds, textures, movement, and orientation. Record source and exchange hashes so the runtime reviewer can identify the same copy. [Asset creation](ASSET_CREATION.md) · [Native gameplay review](NATIVE_GAMEPLAY_REVIEW.md)
