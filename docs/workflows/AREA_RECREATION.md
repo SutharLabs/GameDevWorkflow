@@ -9,11 +9,19 @@
 - Register aerial and street views to the same stable controls, such as a junction, roof corner, curb tangent, or pier. Use plan views for road and footprint relationships and street views from at least two bearings for façade depth, thresholds, and roof form. Save each source anchor, modeled offset, and estimated dimension. Preserve the original survey point when authoring a gameplay setback.
 - Capture a top-down view, front-on view, and view from the approach. Save camera position, heading, pitch, horizontal or vertical field of view, and aspect ratio. Match both the target feature and a neighboring anchor when comparing renders.
 
+### World frame and route data
+
+Verify the source-to-game conversion and its inverse at two or more separated anchors. Record units, origin, axis order, elevation, and any deliberate compression. Keep one versioned set of route and access records for the world generator, traffic, mission anchors, map UI, and playtest waypoints.
+
+Give each carriageway, footway, closure, and entrance a stable ID. Record its centerline or footprint, allowed direction, travel modes, and how it connects to neighboring links. For a usable entrance, keep the outside approach, threshold, and inside point together. Attach authored offsets to the corresponding source coordinates. Mark public, restricted, and future links, plus the playable boundary and visible backdrop.
+
 ## 2. Blockout and access
 
 Build roads, footways, boundaries, gates, room thresholds, landmark masses, and mission anchors in simple materials. Register each access point with position, facing, width, owner, access class, and intended state. Measure gate openings and swept leaves, paved forecourt depth, side clearance, curb cuts, and remaining sidewalk width. Record any upper-floor overhang or lower-wall recess separately. Walk a continuous route through each critical access and drive the public road in its permitted directions.
 
 Assign each surface and collider an owner. Inspect imported layers and inherited foundations for overlapping asphalt, raised paving, obsolete wall caps, hidden blockers, and duplicate shelters. Clip only the overlap and preserve neighboring returns and facade detail. Sample support at road seams, divider ends, curb cuts, driveways, and thresholds with the actual player and vehicle clearance needs. Complete the [greybox lock](GREYBOX_LOCK.md).
+
+Where roads meet at grade, join their surfaces before deriving sidewalk edges. Preserve the separate vertical layout of bridges or ramps. Check divider ends, intentional curb openings, and support through the junction at gameplay height. Probe ground support and raised obstacles separately. Inspect the rendered seam and the actual collider at the same route point.
 
 ## 3. Layer and integrate
 

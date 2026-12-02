@@ -4,6 +4,7 @@ Start with the consumer game's instructions, current worktree, and agreed outcom
 
 | Task | Guide |
 | --- | --- |
+| Add or extend an open-world district | [Open-world starting sequence](#open-world-starting-sequence) |
 | Plan, measure, recreate, and review a playable area | [Area recreation](AREA_RECREATION.md) · [Greybox lock](GREYBOX_LOCK.md) |
 | Design and deliver playable characters, vehicles, props, or environment kits | [Asset design](ASSET_DESIGN.md) · [Asset creation](ASSET_CREATION.md) · [Environment pipeline](ENVIRONMENT_ASSET_PIPELINE.md) · [Characters and equipment](CHARACTER_ASSET_PIPELINE.md) |
 | Model, texture, or import an asset | [Blender](BLENDER.md) · [Texture workshop](TEXTURE_WORKSHOP.md) · [Unreal](UNREAL.md) |
@@ -11,6 +12,12 @@ Start with the consumer game's instructions, current worktree, and agreed outcom
 | Test or capture a feature | [Playtest](PLAYTEST.md) · [Demo capture](DEMO_CAPTURE.md) |
 | Coordinate agents or use editor tools | [Agent ownership](../AGENT_WORKFLOW.md) · [Agent tooling](AGENT_TOOLING.md) |
 | Verify a build, archive a patch, or prepare a release | [Build workflow](../BUILD_WORKFLOW.md) · [Git and release](GIT_AND_RELEASE.md) |
+
+## Open-world starting sequence
+
+1. Define the world frame, access classes, and area boundaries. Register a short route from an existing approach through the new area to a usable exit or turnaround. [Area recreation](AREA_RECREATION.md#world-frame-and-route-data)
+2. Prove the route in greybox with the intended player and any vehicles. Then integrate collision, visuals, streaming and map displays against the same route record. [Greybox lock](GREYBOX_LOCK.md) · [Gameplay](GAMEPLAY.md#open-world-routes-and-residency) · [Maps and controls](UI_DESIGN.md#open-world-map-views)
+3. Walk or drive the completed route with the intended inputs. Match reference views, test busy and re-entry conditions, and save evidence tied to the exact packaged build. [Playtest](PLAYTEST.md#open-world-route-coverage)
 
 ## Handoff between sessions
 
