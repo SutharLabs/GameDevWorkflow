@@ -21,4 +21,4 @@ This creates `docs/areas/harbor-market/AREA.md` and folders for references, layo
 
 ## Improve the workflow
 
-Use the development update procedure to turn verified game work into a reusable method, route reusable assets to the asset library, and adopt reviewed workflow revisions. [Development updates](docs/DEVELOPMENT_UPDATES.md) · [Open-world starting sequence](docs/workflows/README.md#open-world-starting-sequence)
+Use the development update procedure to turn verified game work into a reusable method, route reusable assets to the asset library, and adopt reviewed workflow revisions. [Development updates](docs/DEVELOPMENT_UPDATES.md) · [Patch guide](docs/PATCH_GUIDE.md) · [Open-world starting sequence](docs/workflows/README.md#open-world-starting-sequence)

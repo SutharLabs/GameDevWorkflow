@@ -1,5 +1,7 @@
 # UI, maps, and input design
 
+Use the text checklist when shaping and reviewing player-facing Hindi or Marathi. [Hindi and Marathi text](LOCALIZED_TEXT.md)
+
 Name the purpose and entry point for each screen. Keep actions and state visible. Test text length, localization, focus, repeat and hold actions, saved settings, and return behavior with every supported input type.
 
 For a map, record the data source, coordinate projection, zoom choices, bounds, route eligibility and marker ownership. Verify the player, objectives and eligible roads against current gameplay at several positions, including the edge of a newly opened area. A development map can show planned places. Player-facing maps should clearly present the routes the build supports.

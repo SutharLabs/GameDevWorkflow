@@ -1,5 +1,7 @@
 # Environment asset pipeline
 
+Use the text checklist when reproducing a shop sign, wall painting, or localized world label. [Hindi and Marathi text](LOCALIZED_TEXT.md)
+
 Use the [area recreation guide](AREA_RECREATION.md) and [greybox lock](GREYBOX_LOCK.md) for site layout and access. Begin art with one street corner or small cluster that contains the hardest seam, threshold, silhouette, or surface.
 
 1. Register references in plan and street views. Record dimensions as observed, mapped, or estimated. Give each structure and authored offset a stable owner.

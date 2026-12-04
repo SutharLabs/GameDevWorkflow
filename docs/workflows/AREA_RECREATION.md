@@ -31,7 +31,7 @@ Where roads meet at grade, join their surfaces before deriving sidewalk edges. P
 4. Props and planting, then people and vehicles allowed by the route and scene budget.
 5. Lighting, sound and the intended gameplay presentation.
 
-Give each layer an owner and named source. Reuse original structural and material cues from dated references. Author window, façade, and shop variants according to their visible shape, reveal depth, signage and materials. Label inferred or obscured features and review the main views in the target renderer by day and dusk as appropriate. Keep visual detail tiers independent of the tested collision.
+Give each layer an owner and named source. Reuse original structural and material cues from dated references. Author window, façade, and shop variants according to their visible shape, reveal depth, signage and materials. Label inferred or obscured features and review the main views in the target renderer by day and dusk as appropriate. Keep visual detail tiers independent of the tested collision. [Hindi and Marathi text](LOCALIZED_TEXT.md)
 
 ## 4. Review the playable candidate
 
