@@ -7,6 +7,7 @@ Start with the consumer game's instructions, current worktree, and agreed outcom
 | Add or extend an open-world district | [Open-world starting sequence](#open-world-starting-sequence) |
 | Plan, measure, recreate, and review a playable area | [Area recreation](AREA_RECREATION.md) · [Greybox lock](GREYBOX_LOCK.md) |
 | Design and deliver playable characters, vehicles, props, or environment kits | [Asset design](ASSET_DESIGN.md) · [Asset creation](ASSET_CREATION.md) · [Environment pipeline](ENVIRONMENT_ASSET_PIPELINE.md) · [Characters and equipment](CHARACTER_ASSET_PIPELINE.md) |
+| Acquire, download, or promote third-party game assets | [Asset intake and promotion](ASSET_INTAKE.md) |
 | Model, texture, or import an asset | [Blender](BLENDER.md) · [Texture workshop](TEXTURE_WORKSHOP.md) · [Unreal](UNREAL.md) |
 | Change gameplay, animation, audio, VFX, UI, or input | [Gameplay](GAMEPLAY.md) · [Native gameplay review](NATIVE_GAMEPLAY_REVIEW.md) · [UI design](UI_DESIGN.md) |
 | Author or review localized UI, map labels, façade signs, or decals | [Hindi and Marathi text](LOCALIZED_TEXT.md) |

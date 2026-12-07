@@ -9,4 +9,4 @@ Start with the object's role, real dimensions, target viewing distance, intended
 | Landmark and environment kit | Readable silhouette from the route, correct scale and slopes, modular seams and access |
 | Prop | Grounding, reach or use position, identity at gameplay distance and repeat budget |
 
-Review the silhouette and major forms before surface work. Test at actual player and vehicle scale and capture the hardest contact or camera angle before producing variants. [Asset creation](ASSET_CREATION.md) · [Native review](NATIVE_GAMEPLAY_REVIEW.md)
+Review the silhouette and major forms before surface work. Test at actual player and vehicle scale and capture the hardest contact or camera angle before producing variants. [Asset creation](ASSET_CREATION.md) · [Native review](NATIVE_GAMEPLAY_REVIEW.md) · [Third-party asset intake](ASSET_INTAKE.md)

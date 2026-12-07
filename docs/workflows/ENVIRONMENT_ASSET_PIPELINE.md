@@ -10,6 +10,8 @@ Use the [area recreation guide](AREA_RECREATION.md) and [greybox lock](GREYBOX_L
 4. Compare a matched walking and driving view. Check close-range materials, distance readability, and day or night practical lighting as applicable. Measure costs under normal use, including repeated modules and props.
 5. Record source, exchange revision, contact dimensions, material and asset provenance, and the native test evidence. [Texture workshop](TEXTURE_WORKSHOP.md) · [Playtest](PLAYTEST.md)
 
+For sourced models or scanned materials, verify their intake and source permissions, then check the finished asset at real contact scale on the game's packaged renderer. [Asset intake and promotion](ASSET_INTAKE.md)
+
 ## Tiled environments
 
 For tiled worlds, assign multipart fixtures to the tile that supports them and check seams on both sides. Preserve material slots and UVs when trimming an overlap. Compare each detail transition from the playable side and test a tile with a single visual tier. Stream visual tiers separately from the support and blockers the player relies on. [Streaming checks](GAMEPLAY.md#open-world-routes-and-residency)

@@ -10,7 +10,7 @@ Use this procedure when a game session establishes a method that another project
 | Standalone asset that another game can use | [GameDevAssets](https://github.com/SutharLabs/GameDevAssets). Verify the rights to redistribute the proposed files, then use the library's pack workflow to record sources, licenses, versions, checksums, and import conventions. |
 | Named location or character, branding, scene, gameplay contract, engine-specific import, or release evidence | The game that owns it. Record project-specific dependencies, commands, results, and source assets according to that game's policy. |
 
-An asset update may also teach a reusable method. Record pack production and provenance with the asset library and the general method in the owning workflow guide. The consuming game pins the pack ID, version and verified artifact. It stages the selected files at its runtime resource paths and verifies its own import, collision, and gameplay. Its regular build uses those staged inputs.
+An asset update may also teach a reusable method. Record pack production and provenance with the asset library and the general method in the owning workflow guide. The consuming game pins the pack ID, version and verified artifact. It stages the selected files at its runtime resource paths and verifies its own import, collision, and gameplay. Its regular build uses those staged inputs. Use the [third-party asset intake and promotion workflow](workflows/ASSET_INTAKE.md) to check acquisition terms and record the exact downloadable, editable and game-ready files before changing the pin.
 
 ## Turn evidence into a shared guide
 
