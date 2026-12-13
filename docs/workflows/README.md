@@ -8,7 +8,8 @@ Start with the consumer game's instructions, current worktree, and agreed outcom
 | Plan, measure, recreate, and review a playable area | [Area recreation](AREA_RECREATION.md) · [Greybox lock](GREYBOX_LOCK.md) |
 | Design and deliver playable characters, vehicles, props, or environment kits | [Asset design](ASSET_DESIGN.md) · [Asset creation](ASSET_CREATION.md) · [Environment pipeline](ENVIRONMENT_ASSET_PIPELINE.md) · [Characters and equipment](CHARACTER_ASSET_PIPELINE.md) |
 | Acquire, download, or promote third-party game assets | [Asset intake and promotion](ASSET_INTAKE.md) |
-| Model, texture, or import an asset | [Blender](BLENDER.md) · [Texture workshop](TEXTURE_WORKSHOP.md) · [Unreal](UNREAL.md) |
+| Model, texture, or import an asset | [Blender](BLENDER.md) · [Piece-by-Piece 3D & CC0 Intake](PIECE_BY_PIECE_3D_WORKFLOW.md) · [Texture workshop](TEXTURE_WORKSHOP.md) · [Unreal](UNREAL.md) |
+| Recreate a vehicle or real-world hard-surface asset and verify its moving parts | [Reference-led hard-surface assets](REFERENCE_LED_3D_ASSETS.md) |
 | Change gameplay, animation, audio, VFX, UI, or input | [Gameplay](GAMEPLAY.md) · [Native gameplay review](NATIVE_GAMEPLAY_REVIEW.md) · [UI design](UI_DESIGN.md) |
 | Author or review localized UI, map labels, façade signs, or decals | [Hindi and Marathi text](LOCALIZED_TEXT.md) |
 | Test or capture a feature | [Playtest](PLAYTEST.md) · [Demo capture](DEMO_CAPTURE.md) |
